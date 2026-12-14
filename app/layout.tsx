@@ -3,6 +3,7 @@ import { Frank_Ruhl_Libre, Heebo, Roboto_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { SITE_URL } from "@/lib/site"
+import { organizationSchema } from "@/lib/organization"
 
 const frank = Frank_Ruhl_Libre({
   subsets: ["hebrew", "latin"],
@@ -33,25 +34,7 @@ const DESCRIPTION =
 const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Organization",
-      "@id": `${SITE_URL}/#organization`,
-      name: "קולי AI",
-      alternateName: ["Koli AI", "Koli"],
-      description: DESCRIPTION,
-      url: SITE_URL,
-      logo: `${SITE_URL}/koli-logo-static.png`,
-      telephone: "+972-55-564-8222",
-      contactPoint: [
-        {
-          "@type": "ContactPoint",
-          telephone: "+972-55-564-8222",
-          contactType: "sales",
-          areaServed: "IL",
-          availableLanguage: ["he", "en", "ar", "ru", "fr"],
-        },
-      ],
-    },
+    organizationSchema(DESCRIPTION),
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
