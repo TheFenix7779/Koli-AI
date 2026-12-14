@@ -1,3 +1,4 @@
+import { EN_AVAILABLE } from "@/lib/i18n"
 import { GUIDES } from "./guides"
 import { HOME_FAQ } from "./home-faq"
 import { INDUSTRIES } from "./industries"
@@ -13,6 +14,7 @@ export const KNOWN_PATHS: readonly string[] = [
   ...GUIDES.map((g) => g.href),
   "/privacy",
   "/terms",
+  ...[...EN_AVAILABLE].filter((p) => p !== "/").map((p) => `/en${p}`),
   "/tools",
   "/llms.txt",
   "/robots.txt",

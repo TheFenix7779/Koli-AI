@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next"
 import { INDUSTRIES } from "@/lib/industries"
 import { UPDATED_ISO } from "@/lib/legal"
 import { GUIDES } from "@/lib/guides"
+import { EN_AVAILABLE } from "@/lib/i18n"
 import { HOME_UPDATED } from "@/lib/site"
 
 // Dates are hand-maintained in lib/site.ts and lib/guides.ts. Google only trusts <lastmod> when
@@ -15,6 +16,12 @@ import { HOME_UPDATED } from "@/lib/site"
  * `robots: { index: false }`, so it is deliberately left out.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
+  const pages: [string, string][] = [
+    ...INDUSTRIES.map((i): [string, string] => [`/industries/${i.slug}`, i.updated]),
+    ...GUIDES.map((g): [string, string] => [g.href, g.updated]),
+    ["/privacy", UPDATED_ISO],
+    ["/terms", UPDATED_ISO],
+  ]
   return [
     {
       url: "https://koli-ai.com",
@@ -26,12 +33,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: HOME_UPDATED,
       alternates: { languages: { he: "https://koli-ai.com", en: "https://koli-ai.com/en" } },
     },
-    ...INDUSTRIES.map((i) => ({
-      url: `https://koli-ai.com/industries/${i.slug}`,
-      lastModified: i.updated,
-    })),
-    ...GUIDES.map((g) => ({ url: `https://koli-ai.com${g.href}`, lastModified: g.updated })),
-    { url: "https://koli-ai.com/privacy", lastModified: UPDATED_ISO },
-    { url: "https://koli-ai.com/terms", lastModified: UPDATED_ISO },
+    ...pages.flatMap(([path, lastModified]) => {
+      const he = `https://koli-ai.com${path}`
+      const en = `https://koli-ai.com/en${path}`
+      const alternates = { languages: { he, en } }
+      return [
+        { url: he, lastModified, alternates },
+        ...(EN_AVAILABLE.has(path) ? [{ url: en, lastModified, alternates }] : []),
+      ]
+    }),
   ]
 }

@@ -42,7 +42,7 @@ export const metadata: Metadata = industry
         "מארחת AI",
         "AI hostess for restaurants",
       ],
-      alternates: { canonical: PATH },
+      alternates: { canonical: PATH, languages: { he: PATH, en: `/en${PATH}`, "x-default": PATH } },
       openGraph: {
         type: "website",
         locale: "he_IL",

@@ -8,7 +8,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: `${TITLE} | קולי AI`,
   description: DESCRIPTION,
-  alternates: { canonical: "/compare/human-answering-service" },
+  alternates: { canonical: "/compare/human-answering-service", languages: { he: "/compare/human-answering-service", en: "/en/compare/human-answering-service", "x-default": "/compare/human-answering-service" } },
   openGraph: {
     type: "article",
     locale: "he_IL",

@@ -95,13 +95,14 @@ describe("llms.txt", () => {
   })
 })
 
-import { isEnglishPath, toEnglish, toHebrew } from "@/lib/i18n"
+import { EN_AVAILABLE, isEnglishPath, toEnglish, toHebrew } from "@/lib/i18n"
 import { readFileSync } from "node:fs"
 
 describe("language switch", () => {
   it("maps between the Hebrew and English homepages and falls back to /en", () => {
     expect(toEnglish("/")).toBe("/en")
-    expect(toEnglish("/pricing")).toBe("/en")
+    expect(toEnglish("/pricing")).toBe("/en/pricing")
+    expect(toEnglish("/tools")).toBe("/en")
     expect(toHebrew("/en")).toBe("/")
     expect(toHebrew("/en/pricing")).toBe("/pricing")
     expect(isEnglishPath("/en")).toBe(true)
@@ -114,6 +115,40 @@ describe("language switch", () => {
       const hebrew = (src.match(/.*[֐-׿].*/g) ?? []).filter(
         (l) => !/label: "עברית"|greet:/.test(l),
       )
+      expect(hebrew, f).toEqual([])
+    }
+  })
+})
+
+describe("English site", () => {
+  const walk = (dir: string): string[] =>
+    readdirSync(dir).flatMap((n) => {
+      const p = path.join(dir, n)
+      return statSync(p).isDirectory() ? walk(p) : [p]
+    })
+
+  it("every /en page is listed in EN_AVAILABLE and known to the Markdown 404", () => {
+    const root = path.resolve(__dirname, "../app/en")
+    const pages = walk(root)
+      .filter((f) => f.endsWith("page.tsx"))
+      .map((f) => path.relative(root, path.dirname(f)).split(path.sep).join("/"))
+      .filter((p) => p && !p.includes("["))
+    for (const p of pages) {
+      expect(EN_AVAILABLE.has(`/${p}`), p).toBe(true)
+      expect(isKnownPath(`/en/${p}`), p).toBe(true)
+    }
+  })
+
+  it("English pages and data contain no Hebrew", () => {
+    const files = [
+      ...walk(path.resolve(__dirname, "../app/en")),
+      path.resolve(__dirname, "../lib/guides-en.ts"),
+      path.resolve(__dirname, "../lib/industries-en.ts"),
+      path.resolve(__dirname, "../lib/home-faq-en.ts"),
+    ].filter((f) => /\.(tsx?|ts)$/.test(f))
+    for (const f of files) {
+      const src = readFileSync(f, "utf8").replace(/\{\/\*[\s\S]*?\*\/\}/g, "")
+      const hebrew = (src.match(/.*[֐-׿].*/g) ?? []).filter((l) => !/label: "עברית"|greet:/.test(l))
       expect(hebrew, f).toEqual([])
     }
   })

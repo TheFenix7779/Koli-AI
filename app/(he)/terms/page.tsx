@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "תנאי שימוש | קולי AI",
   description:
     "תנאי השימוש בשירות קולי AI: מה השירות עושה, מה הוא לא עושה, תנאי תשלום וביטול, זמינות והגבלת אחריות.",
-  alternates: { canonical: "/terms" },
+  alternates: { canonical: "/terms", languages: { he: "/terms", en: "/en/terms", "x-default": "/terms" } },
 }
 
 export default function TermsPage() {

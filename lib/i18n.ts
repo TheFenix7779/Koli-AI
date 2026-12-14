@@ -3,7 +3,35 @@
  * links to a page's English twin when it is listed here; every other page falls
  * back to the English homepage rather than a 404.
  */
-export const EN_AVAILABLE: ReadonlySet<string> = new Set(["/"])
+export const EN_AVAILABLE: ReadonlySet<string> = new Set([
+  "/",
+  "/about",
+  "/pricing",
+  "/faq",
+  "/ai-receptionist",
+  "/missed-calls-calculator",
+  "/compare/human-answering-service",
+  "/compare/ai-receptionist-israel",
+  "/guides/ai-phone-answering",
+  "/guides/ai-voice-agent",
+  "/guides/arabic-phone-answering",
+  "/guides/hebrew-voice-bot",
+  "/guides/missed-calls",
+  "/guides/russian-phone-answering",
+  "/guides/whatsapp-ai-bot",
+  "/privacy",
+  "/terms",
+  "/industries/restaurants",
+  "/industries/dental-clinics",
+  "/industries/medical-clinics",
+  "/industries/aesthetics-spa",
+  "/industries/law-firms",
+  "/industries/real-estate",
+  "/industries/pharmacies",
+  "/industries/leak-detection",
+  "/industries/plumbers",
+  "/industries/electricians",
+])
 
 const trim = (p: string) => (p.length > 1 ? p.replace(/\/+$/, "") : p)
 
