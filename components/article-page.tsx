@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { LangSwitch } from "@/components/lang-switch"
 import { LogoMark } from "@/components/logo-mark"
 import { MessageCircle, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -30,9 +31,12 @@ export function ArticlePage({
             <LogoMark />
             <span className="display-serif text-2xl text-ink">קולי AI</span>
           </Link>
-          <Link href="/" className="flex items-center gap-1.5 text-body text-muted transition-colors hover:text-ink">
-            קולי AI — מזכירה וירטואלית מבוססת בינה מלאכותית <ArrowRight className="size-4 rotate-180" />
-          </Link>
+          <div className="flex items-center gap-3">
+            <Link href="/" className="flex items-center gap-1.5 text-body text-muted transition-colors hover:text-ink">
+              קולי AI — מזכירה וירטואלית מבוססת בינה מלאכותית <ArrowRight className="size-4 rotate-180" />
+            </Link>
+            <LangSwitch />
+          </div>
         </nav>
       </header>
 

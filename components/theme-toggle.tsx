@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 import { Sun, Moon } from "lucide-react"
 
-export function ThemeToggle() {
+export function ThemeToggle({ labels = ["עבור למצב בהיר", "עבור למצב כהה"] }: { labels?: [string, string] }) {
   const [theme, setTheme] = useState<"dark" | "light">("dark")
 
   useEffect(() => {
@@ -30,7 +30,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label={theme === "dark" ? "עבור למצב בהיר" : "עבור למצב כהה"}
+      aria-label={theme === "dark" ? labels[0] : labels[1]}
       className="flex size-12 cursor-pointer items-center justify-center rounded-lg border border-line text-ink transition-colors duration-200 hover:bg-surface-2"
     >
       {theme === "dark" ? <Sun className="size-[18px]" /> : <Moon className="size-[18px]" />}

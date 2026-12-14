@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { LangSwitch } from "@/components/lang-switch"
 import { LogoMark } from "@/components/logo-mark"
 import { PHONE_DISPLAY } from "@/lib/contact"
 import { PhoneLink } from "@/components/contact-link"
@@ -19,11 +20,12 @@ export function LegalPage({
   return (
     <>
       <header className="border-b border-line">
-        <nav aria-label="ניווט ראשי" className="container-page flex h-16 items-center">
+        <nav aria-label="ניווט ראשי" className="container-page flex h-16 items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5" aria-label="קולי AI (Koli AI) — מזכירה וירטואלית מבוססת בינה מלאכותית">
             <LogoMark />
             <span className="display-serif text-2xl text-ink">קולי AI</span>
           </Link>
+          <LangSwitch />
         </nav>
       </header>
 

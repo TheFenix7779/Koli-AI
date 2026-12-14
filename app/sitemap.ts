@@ -16,7 +16,16 @@ import { HOME_UPDATED } from "@/lib/site"
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: "https://koli-ai.com", lastModified: HOME_UPDATED },
+    {
+      url: "https://koli-ai.com",
+      lastModified: HOME_UPDATED,
+      alternates: { languages: { he: "https://koli-ai.com", en: "https://koli-ai.com/en" } },
+    },
+    {
+      url: "https://koli-ai.com/en",
+      lastModified: HOME_UPDATED,
+      alternates: { languages: { he: "https://koli-ai.com", en: "https://koli-ai.com/en" } },
+    },
     ...INDUSTRIES.map((i) => ({
       url: `https://koli-ai.com/industries/${i.slug}`,
       lastModified: i.updated,

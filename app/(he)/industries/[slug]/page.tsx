@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { LogoMark } from "@/components/logo-mark"
 import Link from "next/link"
+import { LangSwitch } from "@/components/lang-switch"
 import { notFound } from "next/navigation"
 import { MessageCircle, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -74,9 +75,12 @@ export default async function IndustryPage({ params }: { params: Promise<Params>
             <LogoMark />
             <span className="display-serif text-2xl text-ink">קולי AI</span>
           </Link>
-          <Link href="/#industries" className="flex items-center gap-1.5 text-body text-muted transition-colors hover:text-ink">
-            כל התחומים <ArrowRight className="size-4 rotate-180" />
-          </Link>
+          <div className="flex items-center gap-3">
+            <Link href="/#industries" className="flex items-center gap-1.5 text-body text-muted transition-colors hover:text-ink">
+              כל התחומים <ArrowRight className="size-4 rotate-180" />
+            </Link>
+            <LangSwitch />
+          </div>
         </nav>
       </header>
 

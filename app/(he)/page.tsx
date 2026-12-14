@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import { CLIPS, HOME_UPDATED, SITE_URL, transcriptText } from "@/lib/site"
 import { Nav } from "@/components/nav"
 import { Hero } from "@/components/hero"
@@ -11,6 +12,10 @@ import { Integrations } from "@/components/integrations"
 import { Faq } from "@/components/faq"
 import { FinalCta } from "@/components/final-cta"
 import { Footer } from "@/components/footer"
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/", languages: { he: "/", en: "/en", "x-default": "/" } },
+}
 
 const JSON_LD = {
   "@context": "https://schema.org",
