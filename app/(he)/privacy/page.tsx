@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "מדיניות פרטיות | קולי AI",
   description:
     "איזה מידע קולי AI אוספת בשיחות ובאתר, מי ספקי המשנה, כמה זמן המידע נשמר ואיך מבקשים למחוק אותו.",
-  alternates: { canonical: "/privacy" },
+  alternates: { canonical: "/privacy", languages: { he: "/privacy", en: "/en/privacy", "x-default": "/privacy" } },
 }
 
 export default function PrivacyPage() {

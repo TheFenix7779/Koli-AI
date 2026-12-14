@@ -1,0 +1,70 @@
+import Link from "next/link"
+import { LangSwitch } from "@/components/lang-switch"
+import { LogoMark } from "@/components/logo-mark"
+import { PHONE_DISPLAY } from "@/lib/contact"
+import { PhoneLink } from "@/components/contact-link"
+
+/** Shared chrome for /privacy and /terms: plain reading page, no marketing. */
+export function LegalPage({
+  title,
+  updated,
+  intro,
+  children,
+}: {
+  title: string
+  /** Display date, e.g. "19 September 2026". */
+  updated: string
+  intro?: React.ReactNode
+  children: React.ReactNode
+}) {
+  return (
+    <>
+      <header className="border-b border-line">
+        <nav aria-label="Main navigation" className="container-page flex h-16 items-center justify-between">
+          <Link href="/en" className="flex items-center gap-2.5" aria-label="Koli AI: AI virtual receptionist">
+            <LogoMark />
+            <span className="display-serif text-2xl text-ink">Koli AI</span>
+          </Link>
+          <LangSwitch />
+        </nav>
+      </header>
+
+      <main id="main" className="container-page max-w-3xl py-16 md:py-24">
+        <h1 className="display-serif text-balance text-[36px] leading-[1.1] text-ink sm:text-5xl">{title}</h1>
+        <p className="mono-label mt-4 text-faint">Last updated: {updated}</p>
+        {intro && <div className="mt-8 text-body text-muted">{intro}</div>}
+        <div className="mt-12 flex flex-col gap-12">{children}</div>
+      </main>
+
+      <footer className="border-t border-line">
+        <div className="container-page flex flex-wrap items-center justify-between gap-4 py-8 text-body-sm text-muted">
+          <div className="flex gap-6">
+            <Link href="/en" className="hover:text-ink">
+              Home
+            </Link>
+            <Link href="/en/privacy" className="hover:text-ink">
+              Privacy policy
+            </Link>
+            <Link href="/en/terms" className="hover:text-ink">
+              Terms of use
+            </Link>
+          </div>
+          <PhoneLink location="legal-footer" className="ltr font-mono tabular-nums hover:text-ink">
+            {PHONE_DISPLAY}
+          </PhoneLink>
+        </div>
+      </footer>
+    </>
+  )
+}
+
+export function Section({ heading, children }: { heading: string; children: React.ReactNode }) {
+  return (
+    <section className="flex flex-col gap-4">
+      <h2 className="display-serif text-[26px] leading-tight text-ink sm:text-[32px]">{heading}</h2>
+      <div className="flex flex-col gap-4 text-body text-muted [&_a]:text-accent [&_a]:underline-offset-4 hover:[&_a]:underline [&_li]:ms-5 [&_li]:list-disc [&_strong]:text-ink-2">
+        {children}
+      </div>
+    </section>
+  )
+}

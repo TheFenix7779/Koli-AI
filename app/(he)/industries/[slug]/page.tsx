@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   return {
     title,
     description: industry.metaDescription,
-    alternates: { canonical: url },
+    alternates: { canonical: url, languages: { he: url, en: `/en${url}`, "x-default": url } },
     openGraph: { type: "website", locale: "he_IL", url, siteName: "קולי AI", title, description: industry.metaDescription },
     twitter: { card: "summary_large_image", title, description: industry.metaDescription },
   }

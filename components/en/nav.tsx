@@ -12,6 +12,7 @@ const LINKS = [
   { label: "Capabilities", href: "/en#capabilities" },
   { label: "Who it's for", href: "/en#industries" },
   { label: "FAQ", href: "/en#faq" },
+  { label: "Pricing", href: "/en/pricing" },
 ]
 
 export function Nav() {

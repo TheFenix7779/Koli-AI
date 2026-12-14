@@ -13,7 +13,7 @@ const UPDATED = guideUpdated(PATH)
 export const metadata: Metadata = {
   title: `${TITLE} — עונה לטלפון ול-WhatsApp 24/7 | קולי AI`,
   description: DESCRIPTION,
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { he: PATH, en: `/en${PATH}`, "x-default": PATH } },
   openGraph: { type: "article", locale: "he_IL", url: PATH, siteName: "קולי AI", title: TITLE, description: DESCRIPTION },
 }
 
