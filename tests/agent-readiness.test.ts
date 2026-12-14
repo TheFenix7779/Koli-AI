@@ -67,11 +67,12 @@ describe("markdown content", () => {
         const full = path.join(dir, name)
         if (statSync(full).isDirectory()) {
           if (name === "api" || name.startsWith("[")) continue
-          walk(full, `${rel}/${name}`)
+          walk(full, name.startsWith("(") ? rel : `${rel}/${name}`)
         } else if (/^(page|route)\.tsx?$/.test(name)) routes.push(rel || "/")
       }
     }
     walk(path.resolve(__dirname, "../app"), "")
+    expect(routes).toContain("/en")
     for (const r of routes) expect(isKnownPath(r), r).toBe(true)
   })
 })
@@ -91,5 +92,29 @@ describe("llms.txt", () => {
     const body = await llms().text()
     expect(body).toMatch(/^## מתי להשתמש/m)
     expect(body).toContain("wa.me/972555648222")
+  })
+})
+
+import { isEnglishPath, toEnglish, toHebrew } from "@/lib/i18n"
+import { readFileSync } from "node:fs"
+
+describe("language switch", () => {
+  it("maps between the Hebrew and English homepages and falls back to /en", () => {
+    expect(toEnglish("/")).toBe("/en")
+    expect(toEnglish("/pricing")).toBe("/en")
+    expect(toHebrew("/en")).toBe("/")
+    expect(toHebrew("/en/pricing")).toBe("/pricing")
+    expect(isEnglishPath("/en")).toBe(true)
+    expect(isEnglishPath("/enterprise")).toBe(false)
+  })
+  it("English components contain no Hebrew except the recorded-call transcript labels", () => {
+    const dir = path.resolve(__dirname, "../components/en")
+    for (const f of readdirSync(dir)) {
+      const src = readFileSync(path.join(dir, f), "utf8").replace(/\{\/\*[\s\S]*?\*\/\}/g, "")
+      const hebrew = (src.match(/.*[֐-׿].*/g) ?? []).filter(
+        (l) => !/label: "עברית"|greet:/.test(l),
+      )
+      expect(hebrew, f).toEqual([])
+    }
   })
 })

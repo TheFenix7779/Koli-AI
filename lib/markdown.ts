@@ -7,6 +7,7 @@ import { SITE_URL } from "./site"
 /** Every path the site serves. Anything else gets the Markdown 404 for agents. */
 export const KNOWN_PATHS: readonly string[] = [
   "/",
+  "/en",
   ...INDUSTRIES.map((i) => `/industries/${i.slug}`),
   "/industries/restaurants",
   ...GUIDES.map((g) => g.href),

@@ -1,30 +1,10 @@
 import type { Metadata } from "next"
-import { Frank_Ruhl_Libre, Heebo, Roboto_Mono } from "next/font/google"
+import { frank, heebo, robotoMono, THEME_SCRIPT } from "@/lib/fonts"
 import { Analytics } from "@vercel/analytics/next"
-import "./globals.css"
+import "../globals.css"
 import { SITE_URL } from "@/lib/site"
 import { organizationSchema } from "@/lib/organization"
 
-const frank = Frank_Ruhl_Libre({
-  subsets: ["hebrew", "latin"],
-  weight: ["300", "400"],
-  variable: "--font-frank",
-  display: "swap",
-})
-
-const heebo = Heebo({
-  subsets: ["hebrew", "latin"],
-  weight: ["300", "400", "500"],
-  variable: "--font-heebo",
-  display: "swap",
-})
-
-const robotoMono = Roboto_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-roboto-mono",
-  display: "swap",
-})
 
 const TITLE = "מזכירה וירטואלית AI שעונה 24/7 | קולי AI"
 const DESCRIPTION =
@@ -77,8 +57,6 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
   },
 }
-
-const THEME_SCRIPT = `(function(){try{var t=localStorage.getItem('koli-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}})()`
 
 export default function RootLayout({
   children,

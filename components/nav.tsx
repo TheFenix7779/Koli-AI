@@ -7,6 +7,7 @@ import { Menu, X, ChevronDown } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { GUIDES } from "@/lib/guides"
 import { ThemeToggle } from "./theme-toggle"
+import { LangSwitch } from "./lang-switch"
 
 const LINKS = [
   { label: "יום עם קולי", href: "/#day" },
@@ -112,6 +113,7 @@ export function Nav() {
           </ul>
 
           <div className="flex items-center gap-2">
+            <LangSwitch />
             <ThemeToggle />
             <div className="hidden md:block">
               <Button asChild>
