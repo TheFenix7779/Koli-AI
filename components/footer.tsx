@@ -29,6 +29,10 @@ export function Footer() {
             <Link href="/faq" className="transition-colors duration-200 hover:text-pure">שאלות ותשובות</Link>
             <Link href="/compare/ai-receptionist-israel" className="transition-colors duration-200 hover:text-pure">השוואת מזכירות AI</Link>
             <Link href="/compare/ai-receptionist-vs-voicemail" className="transition-colors duration-200 hover:text-pure">AI מול תא קולי</Link>
+            <Link href="/compare/best-ai-receptionists-israel" className="transition-colors duration-200 hover:text-pure">שמונה שירותי מזכירה AI</Link>
+            <Link href="/guides/ai-receptionist-checklist" className="transition-colors duration-200 hover:text-pure">צ׳קליסט לבחירת מזכירה AI</Link>
+            <Link href="/guides/ai-receptionist-whatsapp-and-phone" className="transition-colors duration-200 hover:text-pure">מזכירה AI לטלפון ול־WhatsApp</Link>
+            <Link href="/guides/ai-receptionist-for-clinics" className="transition-colors duration-200 hover:text-pure">מזכירה AI למרפאות</Link>
             <Link href="/about" className="transition-colors duration-200 hover:text-pure">עלינו</Link>
             <Link href="/privacy" className="transition-colors duration-200 hover:text-pure">מדיניות פרטיות</Link>
             <Link href="/terms" className="transition-colors duration-200 hover:text-pure">תנאי שימוש</Link>

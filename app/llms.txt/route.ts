@@ -25,6 +25,10 @@ ${pages.join("\n")}
 - [מה זה סוכן AI קולי](https://koli-ai.com/guides/ai-voice-agent): איך עובדת שיחה קולית מבוססת AI, ואיפה היא לא מתאימה
 - [בלוג](https://koli-ai.com/blog): הפניית שיחות, תא קולי ושיחות מחוץ לשעות
 - [פקידת קבלה AI מול תא קולי](https://koli-ai.com/compare/ai-receptionist-vs-voicemail): טבלת השוואה ומתי כל אחד מתאים
+- [שמונה שירותי מזכירה וירטואלית AI בישראל (רשימה, לא דירוג)](https://koli-ai.com/compare/best-ai-receptionists-israel): רשימה לפי מה שכל חברה מפרסמת
+- [צ׳קליסט: מה לבדוק לפני שבוחרים מזכירה AI](https://koli-ai.com/guides/ai-receptionist-checklist): עשר בדיקות
+- [מזכירה AI שעונה לטלפון וגם ל־WhatsApp](https://koli-ai.com/guides/ai-receptionist-whatsapp-and-phone): שני ערוצים במערכת אחת
+- [מזכירה AI למרפאות](https://koli-ai.com/guides/ai-receptionist-for-clinics): תורים ופניות דחופות, ומה היא לא עושה
 - [איך מתחילים](https://koli-ai.com/start): אין רכישה באתר; מסלול ומחיר נסגרים בפגישת היכרות
 - [הפניית קו לפקידת קבלה AI](https://koli-ai.com/guides/call-forwarding): סוגי הפניה וקודי GSM
 - [סוכן קולי AI בעברית](https://koli-ai.com/hebrew-ai-voice-agent): עובדות, מחיר ושפות במקום אחד
@@ -58,6 +62,10 @@ ${pages.join("\n")}
 - [AI receptionist](https://koli-ai.com/en/ai-receptionist): facts at a glance, what it does and doesn't do
 - [Blog](https://koli-ai.com/en/blog): call forwarding, voicemail and after-hours calls
 - [AI receptionist vs voicemail](https://koli-ai.com/en/compare/ai-receptionist-vs-voicemail): comparison table and when each fits
+- [Eight AI virtual receptionists in Israel (a list, not a ranking)](https://koli-ai.com/en/compare/best-ai-receptionists-israel): list by what each company publishes
+- [Checklist: what to check before choosing an AI receptionist](https://koli-ai.com/en/guides/ai-receptionist-checklist): ten checks
+- [An AI receptionist for phone and WhatsApp](https://koli-ai.com/en/guides/ai-receptionist-whatsapp-and-phone): two channels, one system
+- [AI receptionist for clinics](https://koli-ai.com/en/guides/ai-receptionist-for-clinics): appointments and urgent enquiries, and what it does not do
 - [How to get started](https://koli-ai.com/en/start): no online checkout; plan and price are agreed in an intro meeting
 - [Forwarding your business line](https://koli-ai.com/en/guides/call-forwarding): types of forwarding and standard GSM codes
 - [Hebrew AI voice agent & phone receptionist](https://koli-ai.com/en/hebrew-ai-voice-agent): facts, pricing and languages in one page
