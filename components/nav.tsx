@@ -15,7 +15,11 @@ const LINKS = [
   { label: "למי זה מתאים", href: "/#industries" },
   { label: "מסעדות", href: "/industries/restaurants" },
   { label: "שאלות", href: "/#faq" },
+  { label: "מחיר", href: "/pricing" },
 ]
+
+// Pricing is a top-level link, so the guides dropdown doesn't list it a second time.
+const GUIDE_LINKS = GUIDES.filter((g) => g.href !== "/pricing")
 
 /** Desktop dropdown for the guide and pricing pages. */
 function GuidesMenu() {
@@ -67,7 +71,7 @@ function GuidesMenu() {
         hidden={!open}
         className="absolute end-0 top-full z-50 mt-2 min-w-60 overflow-hidden rounded-cards border border-line bg-canvas p-1.5 shadow-xl"
       >
-        {GUIDES.map((g) => (
+        {GUIDE_LINKS.map((g) => (
           <li key={g.href}>
             <Link
               href={g.href}
@@ -152,7 +156,7 @@ export function Nav() {
               <li className="mt-2 border-t border-line pt-3">
                 <span className="mono-label block px-3.5 text-faint">מדריכים</span>
               </li>
-              {GUIDES.map((g) => (
+              {GUIDE_LINKS.map((g) => (
                 <li key={g.href}>
                   <Link
                     href={g.href}
