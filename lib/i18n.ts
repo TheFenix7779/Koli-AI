@@ -16,6 +16,8 @@ export const EN_AVAILABLE: ReadonlySet<string> = new Set([
   "/guides/ai-voice-agent",
   "/guides/arabic-phone-answering",
   "/hebrew-ai-voice-agent",
+  "/start",
+  "/guides/call-forwarding",
   "/guides/hebrew-voice-bot",
   "/guides/missed-calls",
   "/guides/russian-phone-answering",
@@ -32,6 +34,9 @@ export const EN_AVAILABLE: ReadonlySet<string> = new Set([
   "/industries/leak-detection",
   "/industries/plumbers",
   "/industries/electricians",
+  "/industries/veterinary",
+  "/industries/auto-repair",
+  "/industries/accounting",
 ])
 
 const trim = (p: string) => (p.length > 1 ? p.replace(/\/+$/, "") : p)

@@ -15,6 +15,8 @@ export const GUIDES = [
   { href: "/guides/whatsapp-ai-bot", label: "בוט וואטסאפ עם AI", updated: "2026-11-14" },
   { href: "/missed-calls-calculator", label: "מחשבון שיחות שלא נענו", updated: "2026-11-14" },
   { href: "/guides/ai-voice-agent", label: "מה זה סוכן AI קולי", updated: "2026-11-14" },
+  { href: "/start", label: "איך מתחילים", updated: "2026-12-16" },
+  { href: "/guides/call-forwarding", label: "הפניית קו לפקידת קבלה AI", updated: "2026-12-16" },
   { href: "/hebrew-ai-voice-agent", label: "סוכן קולי AI בעברית", updated: "2026-12-15" },
   { href: "/guides/hebrew-voice-bot", label: "בוט קולי בעברית", updated: "2026-12-15" },
   { href: "/guides/missed-calls", label: "שיחות שלא נענו בעסק", updated: "2026-10-03" },
