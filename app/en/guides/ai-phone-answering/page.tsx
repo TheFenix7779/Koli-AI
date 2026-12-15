@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { ArticlePage, Section, articleJsonLd } from "@/components/en/article-page"
+import { ArticlePage, FactTable, Section, articleJsonLd } from "@/components/en/article-page"
+import { FACTS_EN } from "@/lib/facts"
 import { guideUpdated } from "@/lib/guides"
 
 const PATH = "/en/guides/ai-phone-answering"
@@ -94,6 +95,10 @@ export default function AiPhoneAnsweringGuide() {
           { href: "/en/pricing", label: "How much an AI virtual receptionist costs" },
         ]}
       >
+        <Section heading="Koli AI at a glance">
+          <FactTable rows={FACTS_EN} />
+        </Section>
+
         <Section heading="The short answer">
           <p>
             <strong>

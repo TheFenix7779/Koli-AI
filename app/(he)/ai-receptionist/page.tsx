@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { ArticlePage, Section, articleJsonLd } from "@/components/article-page"
+import { ArticlePage, FactTable, Section, articleJsonLd } from "@/components/article-page"
+import { FACTS_HE } from "@/lib/facts"
 import { AudioDemo } from "@/components/audio-demo"
 import { guideUpdated } from "@/lib/guides"
 import { INDUSTRIES } from "@/lib/industries"
@@ -39,6 +40,7 @@ export default function AiReceptionistPage() {
         eyebrow="פקידת קבלה AI"
         title={TITLE}
         lead="פקידת קבלה AI עונה לכל שיחה שנכנסת לעסק — גם כשהצוות באמצע עבודה, בהפסקה או אחרי סגירה. הדף הזה מסביר מה היא עושה בפועל, איפה היא לא מתאימה, ואיך נשמעת שיחה אמיתית איתה."
+        updated={UPDATED}
         location="ai-receptionist"
         related={[
           { href: "/pricing", label: "כמה עולה מזכירה וירטואלית AI" },
@@ -46,6 +48,10 @@ export default function AiReceptionistPage() {
           { href: "/guides/missed-calls", label: "שיחות שלא נענו בעסק" },
         ]}
       >
+        <Section heading="קולי AI במבט מהיר">
+          <FactTable rows={FACTS_HE} />
+        </Section>
+
         <Section heading="מה זה פקידת קבלה AI">
           <p>
             <strong>

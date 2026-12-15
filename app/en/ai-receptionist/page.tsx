@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { ArticlePage, FactTable, Section, articleJsonLd } from "@/components/en/article-page"
 import { AudioDemo } from "@/components/en/audio-demo"
 import { guideUpdated } from "@/lib/guides"
+import { FACTS_EN } from "@/lib/facts"
 import { INDUSTRIES_EN as INDUSTRIES } from "@/lib/industries-en"
 
 const PATH = "/en/ai-receptionist"
@@ -48,19 +49,7 @@ export default function AiReceptionistPage() {
         ]}
       >
         <Section heading="Koli AI at a glance">
-          <FactTable
-            rows={[
-              ["What it is", "A Hebrew-first AI receptionist that answers business phone calls and WhatsApp messages."],
-              ["Hours", "24/7, including evenings, weekends and holidays."],
-              ["Languages", "Hebrew, Arabic, Russian, English and French, switching to the caller's language mid-call."],
-              ["Booking", "Books, moves and cancels appointments in Google Calendar or the calendar or CRM you already use."],
-              ["Urgent cases", "Flags urgent enquiries and passes them to your team with an alert."],
-              ["Records", "Every call is logged, so you can see who called and what they needed."],
-              ["Pricing", "Fixed monthly price by business type, from ₪790 (Essential ₪790, Pro ₪1,190, Premium ₪1,690), plus a one-off setup fee. The full system in every plan; two months free when paid annually. See the pricing page."],
-              ["Getting started", "A short, free intro chat on WhatsApp or by phone (055-564-8222), with no commitment."],
-              ["Not for", "Emergency services, medical or legal advice, outbound sales calls, or businesses outside Israel."],
-            ]}
-          />
+          <FactTable rows={FACTS_EN} />
         </Section>
 
         <Section heading="What an AI receptionist is">

@@ -29,6 +29,7 @@ export default function HebrewVoiceBotGuide() {
         lead="דמו של בוט קולי כמעט תמיד נשמע מצוין, כי הוא רץ על התסריט שהספק בחר. הדף הזה הוא צ'קליסט לבדיקה שלכם — מה לבדוק, ואיך לגרום לשיחת הדמו להיראות כמו יום אמיתי בעסק."
         location="guide-hebrew-bot"
         related={[
+          { href: "/hebrew-ai-voice-agent", label: "סוכן קולי AI בעברית: העובדות" },
           { href: "/guides/ai-voice-agent", label: "מה זה סוכן AI קולי" },
           { href: "/industries/dental-clinics", label: "מזכירה וירטואלית למרפאת שיניים" },
           { href: "/pricing", label: "כמה עולה מזכירה וירטואלית AI" },

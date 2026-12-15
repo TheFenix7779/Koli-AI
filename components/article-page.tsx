@@ -11,6 +11,7 @@ export function ArticlePage({
   eyebrow,
   title,
   lead,
+  updated,
   location,
   related,
   children,
@@ -18,6 +19,8 @@ export function ArticlePage({
   eyebrow: string
   title: React.ReactNode
   lead: string
+  /** ISO date (YYYY-MM-DD) the page's copy last changed; shown under the lead. */
+  updated?: string
   /** Analytics label for the CTA on this page. */
   location: string
   related: { href: string; label: string }[]
@@ -44,6 +47,11 @@ export function ArticlePage({
         <span className="mono-label text-muted">{eyebrow}</span>
         <h1 className="display-serif mt-4 text-balance text-[38px] leading-[1.05] text-ink sm:text-6xl">{title}</h1>
         <p className="mt-6 font-light text-subheading text-muted">{lead}</p>
+        {updated && (
+          <p className="mt-4 text-body-sm text-muted">
+            עודכן <time dateTime={updated}>{formatUpdated(updated)}</time>
+          </p>
+        )}
 
         <div className="mt-14 flex flex-col gap-12">{children}</div>
 
@@ -95,6 +103,23 @@ export function ArticlePage({
         </div>
       </footer>
     </>
+  )
+}
+
+const formatUpdated = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("he-IL", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
+
+/** A compact two-column fact sheet: the quotable specifics a buyer (or an AI answer) needs first. */
+export function FactTable({ rows }: { rows: [label: string, value: string][] }) {
+  return (
+    <dl className="grid gap-px overflow-hidden rounded-cards border border-line bg-line sm:grid-cols-[minmax(0,12rem)_1fr]">
+      {rows.map(([label, value]) => (
+        <div key={label} className="contents">
+          <dt className="bg-surface px-5 py-3 text-body-sm font-medium text-ink-2">{label}</dt>
+          <dd className="bg-surface px-5 py-3 text-body-sm text-muted">{value}</dd>
+        </div>
+      ))}
+    </dl>
   )
 }
 

@@ -32,6 +32,7 @@ export default function HebrewVoiceBotGuide() {
         lead="A voice-bot demo almost always sounds excellent, because it runs on the script the vendor chose. This page is a checklist for your own testing: what to check, and how to make the demo call look like a real day at the business."
         location="guide-hebrew-bot"
         related={[
+          { href: "/en/hebrew-ai-voice-agent", label: "Hebrew AI voice agent: the facts" },
           { href: "/en/guides/ai-voice-agent", label: "What is an AI voice agent" },
           { href: "/en/industries/dental-clinics", label: "Virtual receptionist for a dental clinic" },
           { href: "/en/pricing", label: "How much an AI virtual receptionist costs" },

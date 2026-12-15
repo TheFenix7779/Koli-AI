@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { ArticlePage, Section, articleJsonLd } from "@/components/article-page"
+import { ArticlePage, FactTable, Section, articleJsonLd } from "@/components/article-page"
+import { FACTS_HE } from "@/lib/facts"
 import { guideUpdated } from "@/lib/guides"
 
 const PATH = "/guides/ai-phone-answering"
@@ -81,6 +82,7 @@ export default function AiPhoneAnsweringGuide() {
       />
       <ArticlePage
         eyebrow="מדריך"
+        updated={UPDATED}
         title={TITLE}
         lead="מענה טלפוני עם בינה מלאכותית (AI) הוא מערכת שעונה לטלפון של העסק במקומכם, בקול ובשיחה חופשית, בכל שעה, 24/7. הדף הזה מסביר מה היא עושה בפועל, במה היא שונה מהחלופות, ומה כדאי לבדוק לפני שבוחרים שירות."
         location="guide-ai-phone-answering"
@@ -93,6 +95,10 @@ export default function AiPhoneAnsweringGuide() {
           { href: "/pricing", label: "כמה עולה מזכירה וירטואלית AI" },
         ]}
       >
+        <Section heading="קולי AI במבט מהיר">
+          <FactTable rows={FACTS_HE} />
+        </Section>
+
         <Section heading="התשובה הקצרה">
           <p>
             <strong>
