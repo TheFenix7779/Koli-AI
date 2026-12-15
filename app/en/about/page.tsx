@@ -58,6 +58,7 @@ export default function AboutPage() {
         ]}
       >
         <Section heading="Who runs Koli">
+          <p>Koli AI, koli-ai.com, is an AI-based virtual receptionist for businesses in Israel. It is a separate service from others with similar names.</p>
           <p>
             Koli AI is run by <strong>Eden Elnekave</strong> and <strong>Eitan Kadmon</strong>.
             We are a small team, and whoever answers your enquiry is also the person who builds the system and sets it up for your business.
