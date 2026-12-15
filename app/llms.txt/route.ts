@@ -51,7 +51,7 @@ ${pages.join("\n")}
 
 ## English summary (for English-language queries)
 > Koli AI is a Hebrew-first AI receptionist for businesses in Israel. It answers phone calls and WhatsApp messages 24/7, in Hebrew, Arabic, Russian, English and French, books appointments into Google Calendar or an existing CRM, flags urgent cases to your team, and logs every call.
-- Pricing: fixed monthly price by business type, from ₪790/month (Essential ₪790 up to 400 calls; Pro ₪1,190 up to 600; Premium ₪1,690 up to 800; ₪2.5 per extra call), plus a one-off setup fee of ₪1,500 / ₪2,500 / ₪3,900. The full system and all integrations are included in every plan (plans differ only in price and included calls). Annual prepayment: two months free or setup fee waived. No commitment period, prices before VAT. Details: https://koli-ai.com/en/pricing
+- Pricing: fixed monthly price by business type, from ₪790/month (Essential ₪790 up to 400 calls; Pro ₪990 up to 600; Premium ₪1,390 up to 800; ₪2.5 per extra call), plus a one-off setup fee of ₪1,500 / ₪2,500 / ₪3,900. The full system and all integrations are included in every plan (plans differ only in price and included calls). Annual prepayment: two months free or setup fee waived. No commitment period, prices before VAT. Details: https://koli-ai.com/en/pricing
 - Not for: emergency services, medical or legal advice, outbound sales calls, businesses outside Israel.
 - Start: free intro chat on WhatsApp (https://wa.me/972555648222) or by phone, 055-564-8222.
 - [AI receptionist](https://koli-ai.com/en/ai-receptionist): facts at a glance, what it does and doesn't do
