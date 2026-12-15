@@ -1,9 +1,12 @@
 import type { Metadata } from "next"
 import { ArticlePage, Section, articleJsonLd } from "@/components/en/article-page"
+import { PricingTable } from "@/components/pricing-table"
+import { guideUpdated } from "@/lib/guides"
+import { CUSTOM_ABOVE_CALLS, EXTRA_CALL_PRICE, FROM_PRICE, nis } from "@/lib/pricing"
 
-const TITLE = "How much does an AI virtual receptionist cost"
+const TITLE = "AI Receptionist Pricing in Israel: from ₪790 a Month"
 const DESCRIPTION =
-  "What determines the price of an AI virtual receptionist, how to compare it with the full cost of a receptionist at your business, and what to ask every vendor before you sign."
+  "Koli AI pricing: a fixed monthly price by business type from ₪790, plus a one-off setup fee. Everything included, no commitment period. How the price is set and how to compare it with a human receptionist."
 
 export const metadata: Metadata = {
   title: `${TITLE} | Koli AI`,
@@ -12,6 +15,8 @@ export const metadata: Metadata = {
   openGraph: { type: "article", locale: "en_US", url: "/en/pricing", siteName: "Koli AI", title: TITLE, description: DESCRIPTION },
 }
 
+const UPDATED = guideUpdated("/pricing")
+
 export default function PricingPage() {
   return (
     <>
@@ -19,14 +24,15 @@ export default function PricingPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
-            articleJsonLd({ title: TITLE, description: DESCRIPTION, path: "/pricing", section: "Pricing" }),
+            articleJsonLd({ title: TITLE, description: DESCRIPTION, path: "/pricing", section: "Pricing", published: UPDATED, modified: UPDATED }),
           ),
         }}
       />
       <ArticlePage
         eyebrow="Pricing"
+        updated={UPDATED}
         title={TITLE}
-        lead="There is no standard price list for this category, and whoever publishes a single number is usually describing one very specific package. This page explains what actually makes up the price, so you can compare offers and not just numbers."
+        lead="Koli AI costs a fixed monthly price that depends on the type of business, from ₪790 a month plus a one-off setup fee. Everything is included at every level. This page shows the prices and explains what sets them, so you can compare offers and not just numbers."
         location="pricing"
         related={[
           { href: "/en/compare/human-answering-service", label: "Human answering vs. AI receptionist" },
@@ -35,47 +41,69 @@ export default function PricingPage() {
           { href: "/en/guides/ai-voice-agent", label: "What is an AI voice agent" },
         ]}
       >
-        <Section heading="Why there's no fixed price list">
+        <Section heading="Koli AI prices">
           <p>
             <strong>
-              An AI virtual receptionist is priced as a monthly subscription, and the price almost always follows
-              usage volume rather than the number of features.
+              A fixed monthly price by business type, plus a one-off setup fee. Prices are in shekels, before VAT.
             </strong>{" "}
-            The market norm is to charge by call minutes or by the number of enquiries per month, sometimes with a one-off setup fee.
+            Every level includes everything below. The levels differ only in the type of business, the number of calls included
+            and the setup work.
+          </p>
+          <PricingTable
+            lang="en"
+            labels={{ plan: "Plan", business: "Business type", monthly: "Per month", calls: "Calls included", setup: "One-off setup" }}
+          />
+          <ul className="flex flex-col gap-2">
+            <li>
+              <strong>A call</strong> is any enquiry that was answered, by phone or WhatsApp, counted once per contact per day.
+              Spam and calls under ten seconds aren&apos;t counted.
+            </li>
+            <li>
+              <strong>Above the included calls</strong> each extra call costs {nis(EXTRA_CALL_PRICE)}. Above {CUSTOM_ABOVE_CALLS.toLocaleString("en-US")}{" "}
+              calls a month the price is set in a short call.
+            </li>
+            <li>
+              <strong>No commitment period.</strong> You can end it with 30 days&apos; notice.
+            </li>
+          </ul>
+        </Section>
+
+        <Section heading="What every plan includes">
+          <ul className="flex flex-col gap-2">
+            <li>Answering phone calls and WhatsApp messages, 24/7</li>
+            <li>Hebrew, Arabic, Russian, English and French, switching to the caller&apos;s language</li>
+            <li>Booking, moving and cancelling appointments in Google Calendar or your existing calendar or CRM</li>
+            <li>Detecting urgent enquiries and alerting your team</li>
+            <li>A log of every call and a monthly report</li>
+            <li>Script changes when your hours, prices or services change</li>
+            <li>Help getting started: script, knowledge base, calendar connection, voice tuning and test calls (this is the setup fee)</li>
+          </ul>
+        </Section>
+
+        <Section heading="Why the price depends on business type">
+          <p>
+            A call to a dental clinic or a law firm usually means a new patient or client, and needs a connection to the booking
+            system and careful handling of personal details. A call to a restaurant or a pharmacy is more repetitive and the setup is
+            simpler. The price follows that, not the number of features: everything is included in every plan.
           </p>
           <p>
-            A dental clinic that gets forty calls a day and a law firm that gets five are completely different
-            businesses in terms of load, even if both want exactly the same thing: for someone to answer. A single
-            price would mean one of them subsidises the other.
-          </p>
-          <p>
-            So our price is set in a short call where we understand the volume. What we can promise up front is that the number will be
-            clear, monthly, and with no commitment period. You can end it with 30 days&apos; notice.
+            If your business doesn&apos;t fit one of the types above, or you need several branches or lines, we set the price in a short
+            call. Starting prices are from {nis(FROM_PRICE)} a month.
           </p>
         </Section>
 
-        <Section heading="What sets the price">
+        <Section heading="What can change the price">
           <ul className="flex flex-col gap-3">
             <li>
-              <strong>Number of calls.</strong> The most significant factor. A business with a hundred calls a month and one with
-              a thousand don&apos;t pay the same.
+              <strong>Number of calls.</strong> Each plan includes a ceiling of calls a month. A business with a thousand calls a
+              month needs a different plan from one with a hundred.
             </li>
             <li>
-              <strong>What Koli does on the call.</strong> Answering fixed information is the simple part. Booking an appointment
-              straight into the calendar, sorting by type of enquiry or detecting an urgent case add logic, and therefore cost.
+              <strong>Several branches or lines.</strong> Each one needs its own script and calendar.
             </li>
             <li>
-              <strong>Channels.</strong> Phone only, or phone and WhatsApp messages in the same system.
-            </li>
-            <li>
-              <strong>Languages.</strong> Hebrew-only answering versus answering that switches automatically to the caller&apos;s language.
-            </li>
-            <li>
-              <strong>Integrations.</strong> Connecting to Google Calendar and a logging sheet is the standard. Connecting to a
-              calendar or CRM you already have is also possible, and sometimes needs adaptation work.
-            </li>
-            <li>
-              <strong>Operating hours.</strong> Round-the-clock answering, or only outside working hours as a backup.
+              <strong>A dedicated system.</strong> Connecting to Google Calendar is standard. Connecting to a dedicated
+              clinic-management system or a custom CRM is checked on its own merits and may add to the setup.
             </li>
           </ul>
         </Section>
@@ -151,8 +179,7 @@ export default function PricingPage() {
 
         <Section heading="What isn&apos;t in the price">
           <p>
-            The telephony costs themselves, the number and call minutes, are separate and depend on your provider. If you need a
-            connection to a dedicated clinic-management system, that is checked on its own merits and not promised in advance.
+            The telephony costs themselves, the number and call minutes, are separate and depend on your provider.
           </p>
           <p>
             And it&apos;s worth saying explicitly: Koli handles calls, not the treatment itself. The <a href="/en/terms">terms of

@@ -17,7 +17,7 @@ ${pages.join("\n")}
 - [שאלות ותשובות](https://koli-ai.com/faq): תשובות קצרות על שפות, WhatsApp, יומן, מחיר, פרטיות ומגבלות
 - [השוואת מזכירות AI בישראל](https://koli-ai.com/compare/ai-receptionist-israel): קולי, Genie, MR.BOT ומזכירה לפי מה שכל חברה מפרסמת, עם מקורות
 - [מי עומד מאחורי קולי AI](https://koli-ai.com/about): מי מפעיל את השירות, על אילו טכנולוגיות הוא בנוי ומה הוא לא עושה
-- [כמה עולה מזכירה וירטואלית AI](https://koli-ai.com/pricing): מה מרכיב את המחיר ואיך להשוות אותו לעלות המלאה של מזכירה
+- [כמה עולה מזכירה וירטואלית AI](https://koli-ai.com/pricing): מחיר חודשי קבוע לפי סוג העסק (מ-₪790 לחודש) ודמי הקמה חד־פעמיים, הכול כלול, בלי התחייבות
 - [מענה אנושי לעסקים מול מזכירה AI](https://koli-ai.com/compare/human-answering-service): השוואה בין מוקד מענה אנושי חיצוני למערכת AI
 - [מענה טלפוני AI לעסקים](https://koli-ai.com/guides/ai-phone-answering): מה מערכת מענה טלפוני AI עושה, במה היא שונה ממזכירה ומתא קולי, ומה לבדוק לפני שבוחרים
 - [בוט וואטסאפ עם בינה מלאכותית לעסק](https://koli-ai.com/guides/whatsapp-ai-bot): שלוש רמות של מענה אוטומטי בוואטסאפ, מה בוט עם AI עושה ומה לבדוק לפני שבוחרים
@@ -47,7 +47,7 @@ ${pages.join("\n")}
 
 ## English summary (for English-language queries)
 > Koli AI is a Hebrew-first AI receptionist for businesses in Israel. It answers phone calls and WhatsApp messages 24/7, in Hebrew, Arabic, Russian, English and French, books appointments into Google Calendar or an existing CRM, flags urgent cases to your team, and logs every call.
-- Pricing: monthly subscription set in a short call based on call volume (no public price list). Details: https://koli-ai.com/en/pricing
+- Pricing: fixed monthly price by business type, from ₪790/month (Essential ₪790 up to 400 calls; Pro ₪1,190 up to 600; Premium ₪1,690 up to 800; ₪2.5 per extra call), plus a one-off setup fee of ₪1,500 / ₪2,500 / ₪3,900. Everything included in every plan, no commitment period, prices before VAT. Details: https://koli-ai.com/en/pricing
 - Not for: emergency services, medical or legal advice, outbound sales calls, businesses outside Israel.
 - Start: free intro chat on WhatsApp (https://wa.me/972555648222) or by phone, 055-564-8222.
 - [AI receptionist](https://koli-ai.com/en/ai-receptionist): facts at a glance, what it does and doesn't do
