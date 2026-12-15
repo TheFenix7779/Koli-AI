@@ -45,6 +45,19 @@ ${pages.join("\n")}
 - זיהוי פניות דחופות הוא מאמץ סביר; האחריות למיון נשארת אצל העסק.
 - קולי אינה נותנת ייעוץ רפואי או משפטי.
 
+## English summary (for English-language queries)
+> Koli AI is a Hebrew-first AI receptionist for businesses in Israel. It answers phone calls and WhatsApp messages 24/7, in Hebrew, Arabic, Russian, English and French, books appointments into Google Calendar or an existing CRM, flags urgent cases to your team, and logs every call.
+- Pricing: monthly subscription set in a short call based on call volume (no public price list). Details: https://koli-ai.com/en/pricing
+- Not for: emergency services, medical or legal advice, outbound sales calls, businesses outside Israel.
+- Start: free intro chat on WhatsApp (https://wa.me/972555648222) or by phone, 055-564-8222.
+- [AI receptionist](https://koli-ai.com/en/ai-receptionist): facts at a glance, what it does and doesn't do
+- [Hebrew AI voice agent / voice bot checklist](https://koli-ai.com/en/guides/hebrew-voice-bot): how to test a Hebrew voice bot before connecting it to a business line
+- [AI phone answering in Israel](https://koli-ai.com/en/guides/ai-phone-answering): what it is and how to choose
+- [What is an AI voice agent](https://koli-ai.com/en/guides/ai-voice-agent)
+- [AI receptionists in Israel compared](https://koli-ai.com/en/compare/ai-receptionist-israel): Koli, Genie, MR.BOT and Mazkira, per each company's own site
+- [Human answering service vs. AI receptionist](https://koli-ai.com/en/compare/human-answering-service)
+- [Restaurants](https://koli-ai.com/en/industries/restaurants), [FAQ](https://koli-ai.com/en/faq), [About](https://koli-ai.com/en/about)
+
 ## יצירת קשר
 - WhatsApp: https://wa.me/972555648222
 - טלפון: 055-564-8222

@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { ArticlePage, Section, articleJsonLd } from "@/components/en/article-page"
+import { ArticlePage, FactTable, Section, articleJsonLd } from "@/components/en/article-page"
 import { AudioDemo } from "@/components/en/audio-demo"
 import { guideUpdated } from "@/lib/guides"
 import { INDUSTRIES_EN as INDUSTRIES } from "@/lib/industries-en"
@@ -11,7 +11,7 @@ const DESCRIPTION =
 const UPDATED = guideUpdated("/ai-receptionist")
 
 export const metadata: Metadata = {
-  title: `${TITLE}: answers the phone and WhatsApp 24/7 | Koli AI`,
+  title: "Hebrew AI Phone Receptionist for Israeli Businesses | Koli AI",
   description: DESCRIPTION,
   alternates: { canonical: PATH, languages: { he: "/ai-receptionist", en: PATH, "x-default": "/ai-receptionist" } },
   openGraph: { type: "article", locale: "en_US", url: PATH, siteName: "Koli AI", title: TITLE, description: DESCRIPTION },
@@ -39,6 +39,7 @@ export default function AiReceptionistPage() {
         eyebrow="AI receptionist"
         title={TITLE}
         lead="An AI receptionist answers every call that comes into the business, even when the team is in the middle of work, on a break or after closing. This page explains what she actually does, where she doesn't fit, and what a real call with her sounds like."
+        updated={UPDATED}
         location="ai-receptionist"
         related={[
           { href: "/en/pricing", label: "How much an AI virtual receptionist costs" },
@@ -46,6 +47,22 @@ export default function AiReceptionistPage() {
           { href: "/en/guides/missed-calls", label: "Missed calls in a business" },
         ]}
       >
+        <Section heading="Koli AI at a glance">
+          <FactTable
+            rows={[
+              ["What it is", "A Hebrew-first AI receptionist that answers business phone calls and WhatsApp messages."],
+              ["Hours", "24/7, including evenings, weekends and holidays."],
+              ["Languages", "Hebrew, Arabic, Russian, English and French, switching to the caller's language mid-call."],
+              ["Booking", "Books, moves and cancels appointments in Google Calendar or the calendar or CRM you already use."],
+              ["Urgent cases", "Flags urgent enquiries and passes them to your team with an alert."],
+              ["Records", "Every call is logged, so you can see who called and what they needed."],
+              ["Pricing", "Monthly subscription, set in a short call based on call volume. See the pricing page for what sets it."],
+              ["Getting started", "A short, free intro chat on WhatsApp or by phone (055-564-8222), with no commitment."],
+              ["Not for", "Emergency services, medical or legal advice, outbound sales calls, or businesses outside Israel."],
+            ]}
+          />
+        </Section>
+
         <Section heading="What an AI receptionist is">
           <p>
             <strong>

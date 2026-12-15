@@ -56,7 +56,7 @@ const FAQ: [string, string][] = [
 ]
 
 export const metadata: Metadata = {
-  title: `${TITLE} | Koli AI`,
+  title: "AI Phone Answering in Israel: Hebrew, 24/7 | Koli AI",
   description: DESCRIPTION,
   alternates: { canonical: PATH, languages: { he: "/guides/ai-phone-answering", en: PATH, "x-default": "/guides/ai-phone-answering" } },
   openGraph: { type: "article", locale: "en_US", url: PATH, siteName: "Koli AI", title: TITLE, description: DESCRIPTION },
@@ -80,6 +80,7 @@ export default function AiPhoneAnsweringGuide() {
         }}
       />
       <ArticlePage
+        updated={UPDATED}
         eyebrow="Guide"
         title={TITLE}
         lead="AI phone answering is a system that answers your business's phone for you, by voice and in free conversation, at any hour, 24/7. This page explains what it actually does, how it differs from the alternatives, and what to check before you choose a service."
