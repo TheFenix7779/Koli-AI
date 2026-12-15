@@ -5,7 +5,7 @@ import { guideUpdated } from "@/lib/guides"
 const PATH = "/en/compare/ai-receptionist-israel"
 const TITLE = "AI Receptionists in Israel Compared: Koli, Genie, MR.BOT and Mazkira"
 const DESCRIPTION =
-  "A factual comparison of four AI virtual-receptionist services in Israel: phone answering, WhatsApp, languages, published price, free trial and calendar integration, according to what each company publishes on its own site."
+  "A factual comparison of eight AI virtual-receptionist services in Israel: phone answering, WhatsApp, languages, published price, free trial and calendar integration, according to what each company publishes on its own site."
 const UPDATED = guideUpdated("/compare/ai-receptionist-israel")
 
 /**
@@ -14,6 +14,16 @@ const UPDATED = guideUpdated("/compare/ai-receptionist-israel")
  * Re-check before editing; prices and plans change often.
  */
 const CHECKED = "3.10.2026"
+
+const CHECKED2 = "16.12.2026"
+
+/** Read on CHECKED2 from one page per vendor. Blank-equivalent: "Not stated on the page we read". */
+const MORE: [string, string, string, string, string][] = [
+  ["Onimli", "From ₪29 a month + VAT, for 10 minutes; first week ₪20 + VAT", "Hebrew (the service itself operates in Hebrew)", "Google Calendar, CRM and webhooks; WhatsApp confirmation and reminder to the caller", "Sign-up in a few minutes"],
+  ["Sinwan", "Per call minute from a prepaid balance; packages from ₪199, no subscription", "Hebrew, English and more", "Checks a calendar and books; connects to your systems", "Not stated on the page we read"],
+  ["Toveya", "Not stated on the page we read", "Hebrew and English, switching within a call", "Books in your calendar; call summary to WhatsApp or email", "Free demo call, no commitment"],
+  ["Inverra", "Per-minute rates of ₪0.58 to ₪0.87 depending on the monthly plan; one-minute minimum per answered call", "Language switching (languages not itemised on the page we read)", "Calendar, WhatsApp and business integrations", "Live Hebrew demo call, no sign-up"],
+]
 
 const VENDORS = ["Koli AI", "Genie", "MR.BOT", "Mazkira"] as const
 
@@ -35,14 +45,14 @@ const ROWS: [string, string, string, string, string][] = [
   ],
   [
     "Published price",
-    "Not published; a quote by volume",
+    "Published: a fixed monthly price by business type, from ₪790 (see the pricing page)",
     "₪179 / ₪549 / ₪3,599 per month",
     "From ₪199 per month",
     "₪39.90 (300 min) / ₪99 (1,000 min) / ₪149 (3,000 min) per month",
   ],
   [
     "Free trial",
-    "A free intro call and demo; no self-service trial",
+    "A free intro meeting; no self-service trial",
     "7 days",
     "7 days, 50 minutes, no credit card",
     "Not stated on the site",
@@ -60,6 +70,10 @@ const ROWS: [string, string, string, string, string][] = [
 const SOURCES = [
   { name: "Genie", href: "https://getgenie.co.il/" },
   { name: "MR.BOT", href: "https://mrbot.ai/virtual-secretary" },
+  { name: "Onimli", href: "https://onimli.com/en/ai-receptionist/" },
+  { name: "Sinwan", href: "https://sinwan.ai/en/phone-answering" },
+  { name: "Toveya", href: "https://toveya.com/en" },
+  { name: "Inverra", href: "https://www.inverra.co/en/ai-receptionist" },
   { name: "Mazkira", href: "https://mazkira.co.il/" },
 ]
 
@@ -91,7 +105,7 @@ export default function CompareVendorsPage() {
       <ArticlePage
         eyebrow="Comparison"
         title={TITLE}
-        lead="Several services in Israel now answer a business's phone with AI. This page compares four of them according to what each company publishes on its own site, including the places where competitors offer something we don't."
+        lead="Several services in Israel now answer a business's phone with AI. This page compares eight of them according to what each company publishes on its own site, including the places where competitors offer something we don't."
         location="compare-vendors"
         related={[
           { href: "/en/ai-receptionist", label: "AI receptionist" },
@@ -106,8 +120,7 @@ export default function CompareVendorsPage() {
               the published price and the ability to try it yourself.
             </strong>{" "}
             Mazkira publishes the lowest price and supports five languages. Genie and MR.BOT offer a 7-day
-            free trial. Koli answers on the phone and WhatsApp in the same system and switches to any language the customer speaks,
-            but doesn&apos;t publish a price list and doesn&apos;t offer a self-service trial.
+            free trial. Koli answers on the phone and WhatsApp in the same system and switches to any language the customer speaks. It publishes a fixed monthly price by business type, from ₪790, and has no self-service trial: you start with an intro meeting.
           </p>
         </Section>
 
@@ -146,6 +159,41 @@ export default function CompareVendorsPage() {
             The information on competitors was taken from their sites on {CHECKED}. &quot;Not stated on the site&quot; means we didn&apos;t find
             the information, not that the service doesn&apos;t have it. Prices and plans change: check each company&apos;s site before
             you decide.
+          </p>
+        </Section>
+
+        <Section heading="Four more services, read {CHECKED2}">
+          <p>
+            We read one page of each of these four sites on {CHECKED2}. A blank means the page we read did not say, not that the
+            product lacks it. Prices are as published then and change often.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-body-sm">
+              <thead>
+                <tr className="border-b border-line-2 text-ink">
+                  {["Service", "Published price", "Languages", "Calendar and WhatsApp", "Try it"].map((h) => (
+                    <th key={h} scope="col" className="py-3 pe-4 text-start font-medium">
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {MORE.map((r) => (
+                  <tr key={r[0]} className="border-b border-line align-top">
+                    {r.map((c, i) => (
+                      <td key={i} className="py-3 pe-4 text-muted">
+                        {c}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            The pattern: three of the four price by usage (per minute or by a minutes package), and Koli prices a fixed monthly
+            fee by business type. Usage pricing is usually cheaper at low call volume; a fixed fee is easier to predict as volume grows.
           </p>
         </Section>
 
