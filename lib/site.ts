@@ -29,5 +29,12 @@ export const CLIPS = {
 
 export type Clip = (typeof CLIPS)[keyof typeof CLIPS]
 
+/**
+ * The sample-call transcripts are an unedited automatic transcription with
+ * recognition errors, so they are hidden until new recordings (with clean,
+ * approved transcripts) replace them. Set to true to show them again.
+ */
+export const SHOW_TRANSCRIPTS = false
+
 /** Flat text for schema.org `transcript`. */
 export const transcriptText = (lines: readonly TranscriptLine[]) => lines.map(([, t]) => t).join(" ")
