@@ -58,6 +58,7 @@ export default function AboutPage() {
         ]}
       >
         <Section heading="מי מפעיל את קולי">
+          <p>Koli AI (קולי AI), koli-ai.com, מזכירה וירטואלית מבוססת בינה מלאכותית לעסקים בישראל. אין קשר בינה לבין שירותים אחרים בעלי שם דומה.</p>
           <p>
             קולי AI מופעלת על ידי <strong>Eden Elnekave</strong> ו־<strong>Eitan Kadmon</strong>.
             אנחנו צוות קטן, ומי שעונה לפנייה שלכם הוא מי שגם בונה את המערכת ומגדיר אותה מול העסק —

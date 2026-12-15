@@ -46,6 +46,10 @@ export function Hero() {
             your team, but for the calls nobody has time to answer.
           </p>
 
+          <p className="animate-fade-in delay-200 -mt-4 max-w-xl text-body-sm text-muted opacity-0">
+            Koli AI, koli-ai.com, is an AI-based virtual receptionist for businesses in Israel.
+          </p>
+
           <div className="animate-fade-in delay-300 flex w-full flex-col gap-3 opacity-0 sm:w-auto sm:flex-row">
             <Button asChild size="lg">
               <WhatsAppLink location="hero">
