@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { track } from "@vercel/analytics"
 import { Play, Pause, ChevronDown } from "lucide-react"
 import { cn } from "@/lib/utils"
-import { CLIPS, type Clip } from "@/lib/site"
+import { CLIPS, SHOW_TRANSCRIPTS, type Clip } from "@/lib/site"
 import { WHATSAPP_URL } from "@/lib/contact"
 
 // Fixed heights: a random waveform would differ between server and client and
@@ -163,6 +163,7 @@ export function AudioDemo({
       </div>
     </div>
 
+      {SHOW_TRANSCRIPTS && (
       <details className="group">
         <summary
           className={cn(
@@ -192,6 +193,7 @@ export function AudioDemo({
           ))}
         </div>
       </details>
+      )}
 
       <p className={cn("text-[12px] leading-relaxed", light ? "text-cloud/60" : "text-faint")}>
         In a recording the Hebrew doesn&apos;t come out perfectly. In a live call it sounds far more natural:{" "}
