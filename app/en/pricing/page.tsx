@@ -2,11 +2,11 @@ import type { Metadata } from "next"
 import { ArticlePage, Section, articleJsonLd } from "@/components/en/article-page"
 import { PricingTable } from "@/components/pricing-table"
 import { guideUpdated } from "@/lib/guides"
-import { CUSTOM_ABOVE_CALLS, EXTRA_CALL_PRICE, FROM_PRICE, nis } from "@/lib/pricing"
+import { ANNUAL_PAID_MONTHS, CUSTOM_ABOVE_CALLS, EXTRA_CALL_PRICE, FROM_PRICE, PLANS, nis } from "@/lib/pricing"
 
 const TITLE = "AI Receptionist Pricing in Israel: from ₪790 a Month"
 const DESCRIPTION =
-  "Koli AI pricing: a fixed monthly price by business type from ₪790, plus a one-off setup fee. Everything included, no commitment period. How the price is set and how to compare it with a human receptionist."
+  "Koli AI pricing: a fixed monthly price by business type from ₪790, plus a one-off setup fee. The full system in every plan, two months free when you pay annually, no commitment period. How the price is set and how to compare it with a human receptionist."
 
 export const metadata: Metadata = {
   title: `${TITLE} | Koli AI`,
@@ -32,7 +32,7 @@ export default function PricingPage() {
         eyebrow="Pricing"
         updated={UPDATED}
         title={TITLE}
-        lead="Koli AI costs a fixed monthly price that depends on the type of business, from ₪790 a month plus a one-off setup fee. Everything is included at every level. This page shows the prices and explains what sets them, so you can compare offers and not just numbers."
+        lead="Koli AI costs a fixed monthly price that depends on the type of business, from ₪790 a month plus a one-off setup fee. The full system is included in every plan. This page shows the prices and explains what sets them, so you can compare offers and not just numbers."
         location="pricing"
         related={[
           { href: "/en/compare/human-answering-service", label: "Human answering vs. AI receptionist" },
@@ -46,8 +46,8 @@ export default function PricingPage() {
             <strong>
               A fixed monthly price by business type, plus a one-off setup fee. Prices are in shekels, before VAT.
             </strong>{" "}
-            Every level includes everything below. The levels differ only in the type of business, the number of calls included
-            and the setup work.
+            Every plan includes the full system and all integrations, exactly the same. The plans differ only in price and in the
+            number of calls included.
           </p>
           <PricingTable
             lang="en"
@@ -68,11 +68,25 @@ export default function PricingPage() {
           </ul>
         </Section>
 
+        <Section heading="Paying annually">
+          <p>
+            <strong>Pay for a year up front and choose one: two months free, or the setup fee waived.</strong> Two months free means
+            you pay for {ANNUAL_PAID_MONTHS} months and get 12:{" "}
+            {PLANS.map((p, i) => (
+              <span key={p.id}>
+                {i > 0 && ", "}
+                {p.name} {nis(p.monthly * ANNUAL_PAID_MONTHS)}
+              </span>
+            ))}{" "}
+            a year.
+          </p>
+        </Section>
+
         <Section heading="What every plan includes">
           <ul className="flex flex-col gap-2">
             <li>Answering phone calls and WhatsApp messages, 24/7</li>
             <li>Hebrew, Arabic, Russian, English and French, switching to the caller&apos;s language</li>
-            <li>Booking, moving and cancelling appointments in Google Calendar or your existing calendar or CRM</li>
+            <li>Booking, moving and cancelling appointments in Google Calendar or your existing calendar or CRM, with every integration included</li>
             <li>Detecting urgent enquiries and alerting your team</li>
             <li>A log of every call and a monthly report</li>
             <li>Script changes when your hours, prices or services change</li>
@@ -82,9 +96,9 @@ export default function PricingPage() {
 
         <Section heading="Why the price depends on business type">
           <p>
-            A call to a dental clinic or a law firm usually means a new patient or client, and needs a connection to the booking
-            system and careful handling of personal details. A call to a restaurant or a pharmacy is more repetitive and the setup is
-            simpler. The price follows that, not the number of features: everything is included in every plan.
+            The system is the same for everyone. What differs is what a call is worth: a call to a dental clinic or a law firm
+            usually means a new patient or client, while a call to a restaurant or a pharmacy is more routine. The price follows that,
+            not the number of features.
           </p>
           <p>
             If your business doesn&apos;t fit one of the types above, or you need several branches or lines, we set the price in a short
@@ -100,10 +114,6 @@ export default function PricingPage() {
             </li>
             <li>
               <strong>Several branches or lines.</strong> Each one needs its own script and calendar.
-            </li>
-            <li>
-              <strong>A dedicated system.</strong> Connecting to Google Calendar is standard. Connecting to a dedicated
-              clinic-management system or a custom CRM is checked on its own merits and may add to the setup.
             </li>
           </ul>
         </Section>

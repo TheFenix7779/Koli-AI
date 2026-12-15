@@ -56,7 +56,7 @@ export default function AiReceptionistPage() {
               ["Booking", "Books, moves and cancels appointments in Google Calendar or the calendar or CRM you already use."],
               ["Urgent cases", "Flags urgent enquiries and passes them to your team with an alert."],
               ["Records", "Every call is logged, so you can see who called and what they needed."],
-              ["Pricing", "Fixed monthly price by business type, from ₪790 (Essential ₪790, Pro ₪1,190, Premium ₪1,690), plus a one-off setup fee. Everything included. See the pricing page."],
+              ["Pricing", "Fixed monthly price by business type, from ₪790 (Essential ₪790, Pro ₪1,190, Premium ₪1,690), plus a one-off setup fee. The full system in every plan; two months free when paid annually. See the pricing page."],
               ["Getting started", "A short, free intro chat on WhatsApp or by phone (055-564-8222), with no commitment."],
               ["Not for", "Emergency services, medical or legal advice, outbound sales calls, or businesses outside Israel."],
             ]}

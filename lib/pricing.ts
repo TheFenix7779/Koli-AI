@@ -35,6 +35,9 @@ export const EXTRA_CALL_PRICE = 2.5
 /** Above this many calls a month the price is set case by case. */
 export const CUSTOM_ABOVE_CALLS = 1500
 
+/** Months paid for in a year when paying annually up front: two months free. */
+export const ANNUAL_PAID_MONTHS = 10
+
 export const FROM_PRICE = PLANS[0].monthly
 
 export const nis = (n: number) => `₪${n.toLocaleString("en-US")}`
