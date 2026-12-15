@@ -693,6 +693,123 @@ export const INDUSTRIES_EN: Industry[] = [
       },
     ],
   },
+  {
+    slug: "veterinary",
+    updated: "2026-12-16",
+    name: "Veterinary clinics",
+    forPhrase: "Virtual receptionist for a veterinary clinic",
+    tagline: "Appointments, vaccinations and urgent calls about an injured animal, without the team leaving the treatment room.",
+    metaDescription:
+      "A virtual receptionist for veterinary clinics: answers the phone and WhatsApp 24/7, books appointments, flags urgent cases to your team and logs every call.",
+    intro:
+      "In a veterinary clinic the team is mid-exam or mid-surgery when the phone rings. Koli answers for them in a natural voice: books an appointment or a vaccination, collects details about the animal, and flags when a pet needs immediate attention and passes it to the team with an alert.",
+    pains: [
+      { title: "Calls missed during treatment", body: "A pet owner looking for a vet usually calls several clinics. A missed call is often a client who went elsewhere." },
+      { title: "Urgent calls buried among routine ones", body: "A call about an injured animal sounds like any other at first. Without triage it waits in line behind vaccination questions." },
+      { title: "Follow-ups that never get booked", body: "Vaccinations and check-ups are easy to postpone, and without a reminder some are never booked." },
+    ],
+    helps: [
+      { title: "Booking appointments and vaccinations", body: "Koli checks your calendar, offers free slots and records the booking, including the type of animal, the owner's name and the reason for the visit." },
+      { title: "Flagging urgent cases", body: "Using the rules your clinic defines, Koli recognises descriptions that need immediate attention and passes them to your team with an alert. It does not give veterinary advice or diagnose." },
+      { title: "Recurring questions", body: "Opening hours, address, parking, which animals you treat and a basic price list: whatever your clinic defined in advance." },
+      { title: "The client's language", body: "Koli switches to the caller's language, including Arabic, Russian, English and French." },
+      { title: "A record of every call", body: "Every call is logged and every enquiry is saved with the contact details given." },
+    ],
+    setup: [
+      "Opening hours, and how out-of-hours calls are handled",
+      "Which animals the clinic treats, and which it does not",
+      "What counts as urgent, and who it goes to",
+      "Which appointment types are booked by phone, and how long they are",
+      "What to say when asked about prices",
+      "How to handle an enquiry that needs a vet and cannot wait",
+    ],
+    inPhrase: "At a veterinary clinic",
+    asks: ["My dog needs a vaccination, any appointment this week?", "My cat hasn't eaten in two days", "Do you treat rabbits?"],
+    reply: "I have Wednesday at 4:30 pm. What is the dog's name and age?",
+    faq: [
+      { q: "Does Koli give veterinary advice?", a: "No. Koli does not diagnose or recommend treatment. It books appointments, answers what the clinic defined, and passes every enquiry that needs a vet to your team." },
+      { q: "What happens in an emergency?", a: "Koli recognises cases by rules the clinic sets and passes them to your team with an immediate alert. It is not a replacement for an emergency service and does not claim to be one." },
+      { q: "Can it connect to our calendar or management system?", a: "The default is Google Calendar, but it can also connect to another calendar or CRM. We go through your systems in the intro meeting." },
+    ],
+  },
+  {
+    slug: "auto-repair",
+    updated: "2026-12-16",
+    name: "Auto repair shops",
+    forPhrase: "Virtual receptionist for a garage",
+    tagline: "Service appointments, price questions and status updates, without leaving the car on the lift.",
+    metaDescription:
+      "A virtual receptionist for garages and auto repair shops: answers the phone and WhatsApp 24/7, books service and inspection appointments, collects vehicle details and flags urgent calls.",
+    intro:
+      "In a garage the hands are busy with a car and the phone keeps ringing. Koli answers instead of the mechanic: collects the vehicle details and a description of the problem, books an appointment and passes on whatever needs a decision.",
+    pains: [
+      { title: "Calls missed while working", body: "Someone with a broken car calls several garages and goes with the first that answers." },
+      { title: "Details missing from the call", body: "Model, year and a description of the fault get written on a note or remembered. When they arrive incomplete, someone has to call back." },
+      { title: "Status questions", body: "Customers call to ask whether the car is ready. Each call interrupts work." },
+    ],
+    helps: [
+      { title: "Booking appointments", body: "Koli checks the calendar, offers free slots and books a service, a check or a test appointment." },
+      { title: "Collecting vehicle details", body: "Make, model, year and a description of the fault are collected in the call and reach the garage in order." },
+      { title: "Urgent calls", body: "A car that broke down on the road or a safety fault is flagged as urgent and passed on with an alert." },
+      { title: "Recurring questions", body: "Hours, address, the services you offer and the vehicles you work on." },
+      { title: "A record of every call", body: "Every call is logged and saved with the contact details." },
+    ],
+    setup: [
+      "Opening hours, and how out-of-hours calls are handled",
+      "Which vehicles and services the garage takes",
+      "What to say when asked about prices",
+      "What counts as urgent, and who it goes to",
+      "Which appointments are booked directly and which are passed on for approval",
+      "How to update a customer who calls to ask about status",
+    ],
+    inPhrase: "At a garage",
+    asks: ["I need the annual service for a 2018 Corolla", "There's a noise from the brakes, can I come tomorrow?", "Do you do the annual inspection?"],
+    reply: "I have tomorrow at 9:00. What is the licence plate, and how many kilometres are on it?",
+    faq: [
+      { q: "Does Koli give price quotes?", a: "Only from a price list the garage defined in advance. When no price is defined it does not make one up, and passes the enquiry to the garage." },
+      { q: "What happens with a safety fault?", a: "Koli flags the call as urgent and passes it to your team with an alert, following the rules the garage set." },
+      { q: "Can it connect to the system we use?", a: "The default is Google Calendar, and it can also connect to another calendar or CRM. We go through it in the intro meeting." },
+    ],
+  },
+  {
+    slug: "accounting",
+    updated: "2026-12-16",
+    name: "Accounting and bookkeeping firms",
+    forPhrase: "Virtual receptionist for an accounting firm",
+    tagline: "Enquiries from new and existing clients, document requests and meeting scheduling, even in tax season.",
+    metaDescription:
+      "A virtual receptionist for accounting firms and tax advisers: answers the phone and WhatsApp 24/7, books meetings, collects enquiry details and passes on what needs an accountant.",
+    intro:
+      "In tax season the firm's phone never stops, and the team is busy with the work itself. Koli answers every enquiry, finds out what the client needs, books a meeting and passes to your team whatever needs an accountant.",
+    pains: [
+      { title: "Tax-season overload", body: "Calls from existing and new clients arrive at once, and most are repeat questions." },
+      { title: "New clients who get no answer", body: "Someone looking for an accountant calls several firms and chooses whoever answers." },
+      { title: "Enquiries that never get recorded", body: "Details given in a call and written on a note get lost." },
+    ],
+    helps: [
+      { title: "Booking meetings", body: "Koli checks the calendar, offers times and books a meeting with the client's details and the subject." },
+      { title: "Sorting enquiries", body: "New client, existing client, a document request or an urgent question: each enquiry is recorded and passed to the right person." },
+      { title: "Recurring questions", body: "Hours, address, the services the firm offers and what to bring to a first meeting." },
+      { title: "The client's language", body: "Koli switches to the caller's language, including Arabic, Russian, English and French." },
+      { title: "A record of every call", body: "Every call is logged and the details are saved." },
+    ],
+    setup: [
+      "Opening hours, and what happens out of hours",
+      "Which services the firm offers and to which clients",
+      "Which meetings are booked directly and which are passed on for approval",
+      "What counts as urgent, for example a nearby filing deadline",
+      "What must not be answered in a call, such as tax advice",
+      "Who each type of enquiry goes to",
+    ],
+    inPhrase: "At an accounting firm",
+    asks: ["I need an accountant for a new business", "What do I need to bring to the meeting?", "I need help with my tax return."],
+    reply: "I'd be glad to book you a meeting. Is it for a new business or an existing one?",
+    faq: [
+      { q: "Does Koli give tax advice?", a: "No. It books meetings, answers general questions the firm defined and passes every professional question to the accountant." },
+      { q: "What about sensitive information?", a: "Koli collects only the details needed for scheduling and does not ask for documents or account numbers in the call." },
+      { q: "Can it connect to the firm's calendar?", a: "Yes, Google Calendar or another calendar you work with. We go through it in the intro meeting." },
+    ],
+  },
 ]
 
 export function getIndustryEn(slug: string) {

@@ -5,7 +5,7 @@ import { FinalCta } from "@/components/en/final-cta"
 import { PricingView, type PricingCopy } from "@/components/pricing-view"
 import { articleJsonLd } from "@/components/en/article-page"
 import { guideUpdated } from "@/lib/guides"
-import { CUSTOM_ABOVE_CALLS, EXTRA_CALL_PRICE, FROM_PRICE, nis } from "@/lib/pricing"
+import { CUSTOM_ABOVE_CALLS, EXTRA_CALL_PRICE, FROM_PRICE, nis, pricingJsonLd } from "@/lib/pricing"
 
 const TITLE = "AI Receptionist Pricing in Israel: from ₪790 a Month"
 const DESCRIPTION =
@@ -157,6 +157,10 @@ export default function PricingPage() {
             articleJsonLd({ title: TITLE, description: DESCRIPTION, path: "/pricing", section: "Pricing", published: UPDATED, modified: UPDATED }),
           ),
         }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingJsonLd("https://koli-ai.com/en/pricing", "Koli AI virtual receptionist", "Fixed monthly price by business type, plus a one-off setup fee. The same full system in every plan.")) }}
       />
       <a
         href="#main"

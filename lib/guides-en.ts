@@ -12,6 +12,8 @@ const LABELS: Record<string, string> = {
   "/guides/whatsapp-ai-bot": "WhatsApp bot with AI",
   "/missed-calls-calculator": "Missed-calls calculator",
   "/guides/ai-voice-agent": "What is an AI voice agent",
+  "/start": "How to get started",
+  "/guides/call-forwarding": "Forwarding your business line",
   "/hebrew-ai-voice-agent": "Hebrew AI voice agent",
   "/guides/hebrew-voice-bot": "Hebrew voice bot",
   "/guides/missed-calls": "Missed calls in a business",

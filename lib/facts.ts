@@ -13,7 +13,7 @@ export const FACTS_EN: [string, string][] = [
   ["Records", "Every call is logged, with a monthly report."],
   ["Pricing", `Fixed monthly price by business type, from ${nis(FROM_PRICE)} (${prices}), plus a one-off setup fee. The same full system in every plan. Two months free, or setup waived, when paid annually.`],
   ["Commitment", "None. You can end it with 30 days' notice."],
-  ["Getting started", `A short, free intro chat on WhatsApp or by phone (${PHONE_DISPLAY}), with no commitment.`],
+  ["Getting started", `There is no online checkout. Plan, price and setup are agreed in a short, free intro meeting (WhatsApp or phone ${PHONE_DISPLAY}), with no commitment.`],
   ["Not for", "Emergency services, medical or legal advice, outbound sales calls, or businesses outside Israel."],
 ]
 
@@ -26,6 +26,6 @@ export const FACTS_HE: [string, string][] = [
   ["תיעוד", "כל שיחה מתועדת, ויש דוח חודשי."],
   ["מחיר", `מחיר חודשי קבוע לפי סוג העסק, מ-${nis(FROM_PRICE)} (${prices}), ודמי הקמה חד־פעמיים. אותה מערכת מלאה בכל מסלול. בתשלום שנתי: חודשיים חינם או הקמה בחינם.`],
   ["התחייבות", "אין. אפשר לסיים בהודעה של 30 יום."],
-  ["איך מתחילים", `שיחת היכרות קצרה וחינם ב־WhatsApp או בטלפון (${PHONE_DISPLAY}), ללא התחייבות.`],
+  ["איך מתחילים", `אין רכישה באתר. מסלול, מחיר והקמה מסכמים בפגישת היכרות קצרה וחינם (WhatsApp או טלפון ${PHONE_DISPLAY}), ללא התחייבות.`],
   ["לא מתאים ל", "שירותי חירום, ייעוץ רפואי או משפטי, שיחות מכירה יוצאות, ועסקים מחוץ לישראל."],
 ]
