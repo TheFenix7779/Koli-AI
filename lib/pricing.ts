@@ -12,8 +12,8 @@ export const PLANS = [
   {
     id: "pro",
     name: "Pro",
-    he: "אינסטלטורים, חשמלאים, איתור נזילות ונדל״ן",
-    en: "Plumbers, electricians, leak detection and real estate",
+    he: "אינסטלטורים, חשמלאים, איתור נזילות, נדל״ן ומוסכים",
+    en: "Plumbers, electricians, leak detection, real estate and garages",
     monthly: 1190,
     calls: 600,
     setup: 2500,
@@ -21,8 +21,8 @@ export const PLANS = [
   {
     id: "premium",
     name: "Premium",
-    he: "מרפאות, אסתטיקה ועורכי דין",
-    en: "Clinics, aesthetics and law firms",
+    he: "מרפאות, אסתטיקה, עורכי דין, וטרינרים ורואי חשבון",
+    en: "Clinics, aesthetics, law firms, veterinary clinics and accounting firms",
     monthly: 1690,
     calls: 800,
     setup: 3900,
