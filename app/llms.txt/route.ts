@@ -23,6 +23,7 @@ ${pages.join("\n")}
 - [בוט וואטסאפ עם בינה מלאכותית לעסק](https://koli-ai.com/guides/whatsapp-ai-bot): שלוש רמות של מענה אוטומטי בוואטסאפ, מה בוט עם AI עושה ומה לבדוק לפני שבוחרים
 - [מחשבון שיחות שלא נענו](https://koli-ai.com/missed-calls-calculator): כלי חינמי שמתרגם שיחות שלא נענו להכנסה שאובדת בחודש ובשנה, לפי המספרים של העסק
 - [מה זה סוכן AI קולי](https://koli-ai.com/guides/ai-voice-agent): איך עובדת שיחה קולית מבוססת AI, ואיפה היא לא מתאימה
+- [סוכן קולי AI בעברית](https://koli-ai.com/hebrew-ai-voice-agent): עובדות, מחיר ושפות במקום אחד
 - [בוט קולי בעברית](https://koli-ai.com/guides/hebrew-voice-bot): צ'קליסט לבדיקת בוט קולי לפני חיבור לקו
 - [שיחות שלא נענו בעסק](https://koli-ai.com/guides/missed-calls): איך לספור שיחות שלא נענו, למה הן מתפספסות וחמש דרכים לטפל בהן
 - [מענה טלפוני ברוסית לעסקים](https://koli-ai.com/guides/russian-phone-answering): האפשרויות למענה ברוסית ומה לבדוק בשיחה עם דוברי רוסית בישראל
@@ -51,6 +52,7 @@ ${pages.join("\n")}
 - Not for: emergency services, medical or legal advice, outbound sales calls, businesses outside Israel.
 - Start: free intro chat on WhatsApp (https://wa.me/972555648222) or by phone, 055-564-8222.
 - [AI receptionist](https://koli-ai.com/en/ai-receptionist): facts at a glance, what it does and doesn't do
+- [Hebrew AI voice agent & phone receptionist](https://koli-ai.com/en/hebrew-ai-voice-agent): facts, pricing and languages in one page
 - [Hebrew AI voice agent / voice bot checklist](https://koli-ai.com/en/guides/hebrew-voice-bot): how to test a Hebrew voice bot before connecting it to a business line
 - [AI phone answering in Israel](https://koli-ai.com/en/guides/ai-phone-answering): what it is and how to choose
 - [What is an AI voice agent](https://koli-ai.com/en/guides/ai-voice-agent)

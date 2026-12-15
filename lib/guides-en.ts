@@ -12,6 +12,7 @@ const LABELS: Record<string, string> = {
   "/guides/whatsapp-ai-bot": "WhatsApp bot with AI",
   "/missed-calls-calculator": "Missed-calls calculator",
   "/guides/ai-voice-agent": "What is an AI voice agent",
+  "/hebrew-ai-voice-agent": "Hebrew AI voice agent",
   "/guides/hebrew-voice-bot": "Hebrew voice bot",
   "/guides/missed-calls": "Missed calls in a business",
   "/guides/russian-phone-answering": "Phone answering in Russian",
