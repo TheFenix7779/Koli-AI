@@ -22,8 +22,13 @@ export function Footer() {
 
           <nav aria-label="קישורים משפטיים" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-body-sm text-cloud/70">
             <Link href="/ai-receptionist" className="transition-colors duration-200 hover:text-pure">פקידת קבלה AI</Link>
+            <Link href="/pricing" className="transition-colors duration-200 hover:text-pure">מחירים</Link>
+            <Link href="/start" className="transition-colors duration-200 hover:text-pure">איך מתחילים</Link>
+            <Link href="/hebrew-ai-voice-agent" className="transition-colors duration-200 hover:text-pure">סוכן קולי AI בעברית</Link>
+            <Link href="/blog" className="transition-colors duration-200 hover:text-pure">בלוג</Link>
             <Link href="/faq" className="transition-colors duration-200 hover:text-pure">שאלות ותשובות</Link>
             <Link href="/compare/ai-receptionist-israel" className="transition-colors duration-200 hover:text-pure">השוואת מזכירות AI</Link>
+            <Link href="/compare/ai-receptionist-vs-voicemail" className="transition-colors duration-200 hover:text-pure">AI מול תא קולי</Link>
             <Link href="/about" className="transition-colors duration-200 hover:text-pure">עלינו</Link>
             <Link href="/privacy" className="transition-colors duration-200 hover:text-pure">מדיניות פרטיות</Link>
             <Link href="/terms" className="transition-colors duration-200 hover:text-pure">תנאי שימוש</Link>

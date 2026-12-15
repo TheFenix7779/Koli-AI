@@ -12,6 +12,7 @@ export const EN_AVAILABLE: ReadonlySet<string> = new Set([
   "/missed-calls-calculator",
   "/compare/human-answering-service",
   "/compare/ai-receptionist-israel",
+  "/compare/ai-receptionist-vs-voicemail",
   "/guides/ai-phone-answering",
   "/guides/ai-voice-agent",
   "/guides/arabic-phone-answering",

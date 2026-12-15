@@ -8,6 +8,9 @@ const COLUMNS: { heading: string; links: { label: string; href: string }[] }[] =
     links: [
       { label: "AI receptionist", href: "/en/ai-receptionist" },
       { label: "Pricing", href: "/en/pricing" },
+      { label: "How to get started", href: "/en/start" },
+      { label: "Hebrew AI voice agent", href: "/en/hebrew-ai-voice-agent" },
+      { label: "Blog", href: "/en/blog" },
       { label: "About", href: "/en/about" },
       { label: "FAQ", href: "/en/faq" },
       { label: "Missed-calls calculator", href: "/en/missed-calls-calculator" },
@@ -18,6 +21,7 @@ const COLUMNS: { heading: string; links: { label: string; href: string }[] }[] =
     links: [
       { label: "AI phone answering", href: "/en/guides/ai-phone-answering" },
       { label: "AI voice agent", href: "/en/guides/ai-voice-agent" },
+      { label: "Forwarding your line", href: "/en/guides/call-forwarding" },
       { label: "WhatsApp AI bot", href: "/en/guides/whatsapp-ai-bot" },
       { label: "Hebrew voice bot", href: "/en/guides/hebrew-voice-bot" },
       { label: "Missed calls", href: "/en/guides/missed-calls" },
@@ -34,6 +38,9 @@ const COLUMNS: { heading: string; links: { label: string; href: string }[] }[] =
       { label: "Restaurants", href: "/en/industries/restaurants" },
       { label: "Real estate", href: "/en/industries/real-estate" },
       { label: "Plumbers", href: "/en/industries/plumbers" },
+      { label: "Veterinary clinics", href: "/en/industries/veterinary" },
+      { label: "Garages", href: "/en/industries/auto-repair" },
+      { label: "Accounting firms", href: "/en/industries/accounting" },
     ],
   },
   {
@@ -41,6 +48,7 @@ const COLUMNS: { heading: string; links: { label: string; href: string }[] }[] =
     links: [
       { label: "Human answering vs AI", href: "/en/compare/human-answering-service" },
       { label: "AI receptionists in Israel", href: "/en/compare/ai-receptionist-israel" },
+      { label: "AI receptionist vs voicemail", href: "/en/compare/ai-receptionist-vs-voicemail" },
       { label: "Privacy policy", href: "/en/privacy" },
       { label: "Terms of use", href: "/en/terms" },
     ],

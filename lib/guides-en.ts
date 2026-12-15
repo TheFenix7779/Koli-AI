@@ -7,6 +7,7 @@ const LABELS: Record<string, string> = {
   "/pricing": "What it costs",
   "/compare/human-answering-service": "Human answering vs. AI",
   "/compare/ai-receptionist-israel": "AI receptionists compared",
+  "/compare/ai-receptionist-vs-voicemail": "AI receptionist vs voicemail",
   "/faq": "Questions and answers",
   "/guides/ai-phone-answering": "AI phone answering",
   "/guides/whatsapp-ai-bot": "WhatsApp bot with AI",

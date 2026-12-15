@@ -10,6 +10,7 @@ export const GUIDES = [
   { href: "/pricing", label: "כמה זה עולה", updated: "2026-12-17" },
   { href: "/compare/human-answering-service", label: "מענה אנושי מול AI", updated: CONTENT_UPDATED },
   { href: "/compare/ai-receptionist-israel", label: "השוואת מזכירות AI", updated: "2026-12-16" },
+  { href: "/compare/ai-receptionist-vs-voicemail", label: "AI מול תא קולי", updated: "2026-12-17" },
   { href: "/faq", label: "שאלות ותשובות", updated: "2026-11-14" },
   { href: "/guides/ai-phone-answering", label: "מענה טלפוני AI", updated: "2026-12-15" },
   { href: "/guides/whatsapp-ai-bot", label: "בוט וואטסאפ עם AI", updated: "2026-11-14" },
