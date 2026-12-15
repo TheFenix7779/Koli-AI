@@ -145,6 +145,7 @@ describe("English site", () => {
       path.resolve(__dirname, "../lib/guides-en.ts"),
       path.resolve(__dirname, "../lib/industries-en.ts"),
       path.resolve(__dirname, "../lib/home-faq-en.ts"),
+      path.resolve(__dirname, "../lib/blog-en.ts"),
     ].filter((f) => /\.(tsx?|ts)$/.test(f))
     for (const f of files) {
       const src = readFileSync(f, "utf8").replace(/\{\/\*[\s\S]*?\*\/\}/g, "")

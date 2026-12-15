@@ -23,6 +23,7 @@ ${pages.join("\n")}
 - [בוט וואטסאפ עם בינה מלאכותית לעסק](https://koli-ai.com/guides/whatsapp-ai-bot): שלוש רמות של מענה אוטומטי בוואטסאפ, מה בוט עם AI עושה ומה לבדוק לפני שבוחרים
 - [מחשבון שיחות שלא נענו](https://koli-ai.com/missed-calls-calculator): כלי חינמי שמתרגם שיחות שלא נענו להכנסה שאובדת בחודש ובשנה, לפי המספרים של העסק
 - [מה זה סוכן AI קולי](https://koli-ai.com/guides/ai-voice-agent): איך עובדת שיחה קולית מבוססת AI, ואיפה היא לא מתאימה
+- [בלוג](https://koli-ai.com/blog): הפניית שיחות, תא קולי ושיחות מחוץ לשעות
 - [איך מתחילים](https://koli-ai.com/start): אין רכישה באתר; מסלול ומחיר נסגרים בפגישת היכרות
 - [הפניית קו לפקידת קבלה AI](https://koli-ai.com/guides/call-forwarding): סוגי הפניה וקודי GSM
 - [סוכן קולי AI בעברית](https://koli-ai.com/hebrew-ai-voice-agent): עובדות, מחיר ושפות במקום אחד
@@ -54,6 +55,7 @@ ${pages.join("\n")}
 - Not for: emergency services, medical or legal advice, outbound sales calls, businesses outside Israel.
 - Start: free intro chat on WhatsApp (https://wa.me/972555648222) or by phone, 055-564-8222.
 - [AI receptionist](https://koli-ai.com/en/ai-receptionist): facts at a glance, what it does and doesn't do
+- [Blog](https://koli-ai.com/en/blog): call forwarding, voicemail and after-hours calls
 - [How to get started](https://koli-ai.com/en/start): no online checkout; plan and price are agreed in an intro meeting
 - [Forwarding your business line](https://koli-ai.com/en/guides/call-forwarding): types of forwarding and standard GSM codes
 - [Hebrew AI voice agent & phone receptionist](https://koli-ai.com/en/hebrew-ai-voice-agent): facts, pricing and languages in one page
