@@ -13,6 +13,8 @@ export const organizationSchema = (description: string) => ({
   description,
   url: SITE_URL,
   logo: `${SITE_URL}/koli-logo-static.png`,
+  // Google Business Profile, supplied by the owner (short link, not opened from the build sandbox).
+  sameAs: ["https://maps.app.goo.gl/QBXgzBkBHiwXuzdq7"],
   telephone: "+972-55-564-8222",
   address: {
     "@type": "PostalAddress",
