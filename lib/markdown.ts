@@ -1,5 +1,6 @@
 import { EN_AVAILABLE } from "@/lib/i18n"
 import { GUIDES } from "./guides"
+import { BLOG_HE } from "./blog"
 import { HOME_FAQ } from "./home-faq"
 import { INDUSTRIES } from "./industries"
 import { PHONE_DISPLAY, WHATSAPP_URL } from "./contact"
@@ -15,6 +16,8 @@ export const KNOWN_PATHS: readonly string[] = [
   "/privacy",
   "/terms",
   ...[...EN_AVAILABLE].filter((p) => p !== "/").map((p) => `/en${p}`),
+  "/blog",
+  ...BLOG_HE.flatMap((p) => [`/blog/${p.slug}`, `/en/blog/${p.slug}`]),
   "/tools",
   "/llms.txt",
   "/robots.txt",
