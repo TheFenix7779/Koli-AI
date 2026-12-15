@@ -1,12 +1,14 @@
 import type { Metadata } from "next"
 import { ArticlePage, Section, articleJsonLd } from "@/components/en/article-page"
+import { guideUpdated } from "@/lib/guides"
 
 const TITLE = "Hebrew Voice Bot: What Actually Works"
+const UPDATED = guideUpdated("/guides/hebrew-voice-bot")
 const DESCRIPTION =
   "A practical checklist for testing a Hebrew voice bot before you connect it to a business line: what to check, which mistakes are common, and three tests you can run yourself in a demo call."
 
 export const metadata: Metadata = {
-  title: `${TITLE} | Koli AI`,
+  title: "Hebrew AI Voice Agent & Voice Bot for Israeli Businesses | Koli AI",
   description: DESCRIPTION,
   alternates: { canonical: "/en/guides/hebrew-voice-bot", languages: { he: "/guides/hebrew-voice-bot", en: "/en/guides/hebrew-voice-bot", "x-default": "/guides/hebrew-voice-bot" } },
   openGraph: { type: "article", locale: "en_US", url: "/en/guides/hebrew-voice-bot", siteName: "Koli AI", title: TITLE, description: DESCRIPTION },
@@ -19,11 +21,12 @@ export default function HebrewVoiceBotGuide() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
-            articleJsonLd({ title: TITLE, description: DESCRIPTION, path: "/en/guides/hebrew-voice-bot", section: "Guide" }),
+            articleJsonLd({ title: TITLE, description: DESCRIPTION, path: "/en/guides/hebrew-voice-bot", section: "Guide", published: UPDATED, modified: UPDATED }),
           ),
         }}
       />
       <ArticlePage
+        updated={UPDATED}
         eyebrow="Guide"
         title={TITLE}
         lead="A voice-bot demo almost always sounds excellent, because it runs on the script the vendor chose. This page is a checklist for your own testing: what to check, and how to make the demo call look like a real day at the business."
