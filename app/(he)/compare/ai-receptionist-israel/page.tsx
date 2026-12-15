@@ -5,7 +5,7 @@ import { guideUpdated } from "@/lib/guides"
 const PATH = "/compare/ai-receptionist-israel"
 const TITLE = "השוואת מזכירות AI בישראל: קולי, Genie, MR.BOT ומזכירה"
 const DESCRIPTION =
-  "השוואה עובדתית בין ארבעה שירותי מזכירה וירטואלית AI בישראל: מענה טלפוני, WhatsApp, שפות, מחיר מפורסם, ניסיון חינם וחיבור ליומן — לפי מה שכל חברה מפרסמת באתר שלה."
+  "השוואה עובדתית בין שמונה שירותי מזכירה וירטואלית AI בישראל: מענה טלפוני, WhatsApp, שפות, מחיר מפורסם, ניסיון חינם וחיבור ליומן — לפי מה שכל חברה מפרסמת באתר שלה."
 const UPDATED = guideUpdated(PATH)
 
 /**
@@ -14,6 +14,16 @@ const UPDATED = guideUpdated(PATH)
  * Re-check before editing; prices and plans change often.
  */
 const CHECKED = "3.10.2026"
+
+const CHECKED2 = "16.12.2026"
+
+/** נקרא ב־CHECKED2 מעמוד אחד לכל ספק. */
+const MORE: [string, string, string, string, string][] = [
+  ["Onimli", "החל מ־₪29 לחודש + מע״מ ל־10 דקות; שבוע ראשון ₪20 + מע״מ", "עברית (השירות עצמו פועל בעברית)", "Google Calendar, CRM ו־webhooks; אישור ותזכורת ב־WhatsApp ללקוח", "הרשמה תוך כמה דקות"],
+  ["Sinwan", "לפי דקת שיחה מיתרה שנטענת מראש; חבילות מ־₪199, בלי מנוי", "עברית, אנגלית ועוד", "בודקת יומן וקובעת; מתחברת למערכות שלכם", "לא מצוין בעמוד שקראנו"],
+  ["Toveya", "לא מצוין בעמוד שקראנו", "עברית ואנגלית, עם מעבר ביניהן באותה שיחה", "קובעת ביומן; סיכום שיחה ל־WhatsApp או למייל", "שיחת דמו חינם, בלי התחייבות"],
+  ["Inverra", "תעריף לדקה של ₪0.58 עד ₪0.87 לפי החבילה החודשית; דקה מינימום לשיחה שנענתה", "מעבר בין שפות (השפות לא מפורטות בעמוד שקראנו)", "יומן, WhatsApp ואינטגרציות עסקיות", "שיחת דמו חיה בעברית, בלי הרשמה"],
+]
 
 const VENDORS = ["קולי AI", "Genie", "MR.BOT", "מזכירה"] as const
 
@@ -35,14 +45,14 @@ const ROWS: [string, string, string, string, string][] = [
   ],
   [
     "מחיר מפורסם",
-    "לא מפורסם; הצעה לפי היקף",
+    "מפורסם: מחיר חודשי קבוע לפי סוג העסק, החל מ־₪790 (בדף המחירים)",
     "₪179 / ₪549 / ₪3,599 לחודש",
     "החל מ־₪199 לחודש",
     "₪39.90 (300 דק׳) / ₪99 (1,000 דק׳) / ₪149 (3,000 דק׳) לחודש",
   ],
   [
     "ניסיון חינם",
-    "שיחת היכרות והדגמה חינם; אין ניסיון בשירות עצמי",
+    "פגישת היכרות חינם; אין ניסיון בשירות עצמי",
     "7 ימים",
     "7 ימים, 50 דקות, בלי כרטיס אשראי",
     "לא מצוין באתר",
@@ -61,6 +71,10 @@ const SOURCES = [
   { name: "Genie", href: "https://getgenie.co.il/" },
   { name: "MR.BOT", href: "https://mrbot.ai/virtual-secretary" },
   { name: "מזכירה", href: "https://mazkira.co.il/" },
+  { name: "Onimli", href: "https://onimli.com/en/ai-receptionist/" },
+  { name: "Sinwan", href: "https://sinwan.ai/en/phone-answering" },
+  { name: "Toveya", href: "https://toveya.com/en" },
+  { name: "Inverra", href: "https://www.inverra.co/en/ai-receptionist" },
 ]
 
 export const metadata: Metadata = {
@@ -107,7 +121,7 @@ export default function CompareVendorsPage() {
             </strong>{" "}
             מזכירה מפרסמת את המחיר הנמוך ביותר ותומכת בחמש שפות. Genie ו־MR.BOT מציעים 7 ימי
             ניסיון חינם. קולי עונה בטלפון וב־WhatsApp באותה מערכת ועוברת לכל שפה שבה הלקוח מדבר,
-            אבל לא מפרסמת מחירון ולא מציעה ניסיון בשירות עצמי.
+            ומפרסמת מחיר חודשי קבוע לפי סוג העסק, החל מ־₪790. אין ניסיון בשירות עצמי: מתחילים בפגישת היכרות.
           </p>
         </Section>
 
@@ -146,6 +160,41 @@ export default function CompareVendorsPage() {
             המידע על המתחרים נלקח מהאתרים שלהם ב־{CHECKED}. &quot;לא מצוין באתר&quot; אומר שלא מצאנו
             את המידע, לא שהשירות לא קיים. מחירים וחבילות משתנים — בדקו באתר של כל חברה לפני
             שמחליטים.
+          </p>
+        </Section>
+
+        <Section heading="ארבעה שירותים נוספים, נבדקו {CHECKED2}">
+          <p>
+            קראנו עמוד אחד מכל אחד מארבעת האתרים האלה ב־{CHECKED2}. ״לא מצוין״ פירושו שהעמוד שקראנו לא אמר, לא שהמוצר חסר.
+            המחירים כפי שפורסמו אז, והם משתנים לעיתים קרובות.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-body-sm">
+              <thead>
+                <tr className="border-b border-line-2 text-ink">
+                  {["שירות", "מחיר מפורסם", "שפות", "יומן ו־WhatsApp", "ניסיון"].map((h) => (
+                    <th key={h} scope="col" className="py-3 pe-4 text-start font-medium">
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {MORE.map((r) => (
+                  <tr key={r[0]} className="border-b border-line align-top">
+                    {r.map((c, i) => (
+                      <td key={i} className="py-3 pe-4 text-muted">
+                        {c}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            התבנית: שלושה מתוך הארבעה מתמחרים לפי שימוש (לדקה או לפי חבילת דקות), וקולי מתמחרת מחיר חודשי קבוע לפי סוג העסק.
+            תמחור לפי שימוש בדרך כלל זול יותר בהיקף שיחות נמוך, ומחיר קבוע קל יותר לחיזוי כשההיקף גדל.
           </p>
         </Section>
 
